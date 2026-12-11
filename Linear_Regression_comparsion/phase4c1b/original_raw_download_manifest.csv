@@ -1,0 +1,2 @@
+filename,url,size_bytes,sha256,source_class,official_project,license_status,status
+2017-05-12_batchdata_updated_struct_errorcorrect.mat,https://huggingface.co/datasets/bsebench-org/severson-2019-raw/resolve/main/2017-05-12_batchdata_updated_struct_errorcorrect.mat,3025320241,9d928ab978f0e3c70b31cb833a749fedd35094d01af76475d69b40aa3497f5ba,public Hugging Face mirror of official MATR release,https://data.matr.io/1/projects/5c48dd2bc625d700019f3204,mirror usage terms not independently verified; follow original project terms,downloaded and hash verified

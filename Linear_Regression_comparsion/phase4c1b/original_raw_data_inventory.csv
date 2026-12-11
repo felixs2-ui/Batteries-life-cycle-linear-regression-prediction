@@ -1,0 +1,4 @@
+item,path,status,source,size_bytes,sha256,contains_I_V_t,contains_measured_Wh
+Severson Batch 1 MATLAB raw traces,D:\zFelix\UIUC\MSE\self_project\project1\Linear_Regression_comparsion\phase4c1b\original_data\2017-05-12_batchdata_updated_struct_errorcorrect.mat,downloaded,https://huggingface.co/datasets/bsebench-org/severson-2019-raw/resolve/main/2017-05-12_batchdata_updated_struct_errorcorrect.mat,3025320241.0,9d928ab978f0e3c70b31cb833a749fedd35094d01af76475d69b40aa3497f5ba,True,False
+Local FastCharge source JSON files,project1/FastCharge,"not found in local project, Downloads or Documents",convert Json to csv.ipynb,,,,True
+Local processed per-cycle summary CSV,D:\zFelix\UIUC\MSE\self_project\project1\summary_csv,available,local conversion notebook,,,False,True

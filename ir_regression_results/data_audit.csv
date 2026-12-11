@@ -1,0 +1,122 @@
+cell_id,barcode,paper_split,missing_required,invalid_lifetime,included
+FastCharge_000045_CH2,EL150800460486,Train,,False,True
+FastCharge_000045_CH1,EL150800460514,Prim. Test,,False,True
+FastCharge_000044_CH12,EL150800463871,Train,,False,True
+FastCharge_000044_CH11,EL150800464002,Prim. Test,,False,True
+FastCharge_000063_CH6,EL150800464865,Prim. Test,,False,True
+FastCharge_000063_CH5,EL150800464977,Train,,False,True
+FastCharge_000025_CH7,EL150800464883,Train,,False,True
+FastCharge_000045_CH3,EL150800460623,Prim. Test,,False,True
+FastCharge_000029_CH10,EL150800463886,Prim. Test,,False,True
+FastCharge_000051_CH15,EL150800463838,Prim. Test,,False,True
+FastCharge_000051_CH16,EL150800453113,Train,,False,True
+FastCharge_000013_CH14,EL150800463882,Train,,False,True
+FastCharge_000018_CH18,EL150800464881,Train,,False,True
+FastCharge_000014_CH23,EL150800460653,Prim. Test,,False,True
+FastCharge_000066_CH25,EL150800460630,Train,,False,True
+FastCharge_000066_CH26,EL150800460617,Prim. Test,,False,True
+FastCharge_000028_CH20,EL150800460468,Prim. Test,,False,True
+FastCharge_000014_CH24,EL150800460522,Train,,False,True
+FastCharge_000065_CH33,EL150800460659,Train,,False,True
+FastCharge_000039_CH27,EL150800460507,Train,,False,True
+FastCharge_000039_CH28,EL150800460644,Prim. Test,,False,True
+FastCharge_000065_CH34,EL150800463198,Prim. Test,,False,True
+FastCharge_000019_CH30,EL150800460436,Prim. Test,,False,True
+FastCharge_000019_CH29,EL150800460640,Train,,False,True
+FastCharge_000046_CH32,EL150800460477,Prim. Test,,False,True
+FastCharge_000023_CH38,EL150800460601,Prim. Test,,False,True
+FastCharge_000023_CH37,EL150800460506,Train,,False,True
+FastCharge_000003_CH40,EL150800460622,Prim. Test,,False,True
+FastCharge_000057_CH36,EL150800460481,Prim. Test,,False,True
+FastCharge_000057_CH35,EL150800460615,Train,,False,True
+FastCharge_000067_CH42,EL150800460642,Prim. Test,,False,True
+FastCharge_000067_CH41,EL150800453773,Train,,False,True
+FastCharge_000058_CH45,EL150800460618,Train,,False,True
+FastCharge_000048_CH44,EL150800460647,Prim. Test,,False,True
+FastCharge_000003_CH39,EL150800460525,Train,,False,True
+FastCharge_000048_CH43,EL150800463229,Train,,False,True
+FastCharge_000008_CH48,EL150800460656,Prim. Test,,False,True
+FastCharge_000008_CH47,EL150800460485,Train,,False,True
+FastCharge_000031_CH9,EL150800460518,Train,,False,True
+FastCharge_000009_CH8,EL150800460596,Prim. Test,,False,True
+FastCharge_000009_CH7,EL150800460611,Train,,False,True
+FastCharge_000009_CH4,EL150800460597,Prim. Test,,False,True
+FastCharge_000041_CH10,EL150800460605,Prim. Test,,False,True
+FastCharge_000038_CH13,EL150800460655,Train,,False,True
+FastCharge_000035_CH12,EL150800460673,Prim. Test,,False,True
+FastCharge_000056_CH11,EL150800460602,Train,,False,True
+FastCharge_000043_CH16,EL150800460451,Prim. Test,,False,True
+FastCharge_000054_CH15,EL150800460634,Train,,False,True
+FastCharge_000033_CH14,EL150800460635,Prim. Test,,False,True
+FastCharge_000000_CH19,EL150800440551,Train,,False,True
+FastCharge_000016_CH17,EL150800460478,Train,,False,True
+FastCharge_000005_CH18,EL150800460480,Prim. Test,,False,True
+FastCharge_000032_CH22,EL150800463245,Prim. Test,,False,True
+FastCharge_000055_CH20,EL150800460652,Prim. Test,,False,True
+FastCharge_000020_CH23,EL150800460501,Train,,False,True
+FastCharge_000022_CH24,EL150800460614,Train,,False,True
+FastCharge_000069_CH25,EL150800460610,Prim. Test,,False,True
+FastCharge_000047_CH21,EL150800460603,Train,,False,True
+FastCharge_000021_CH28,EL150800460510,Prim. Test,,False,True
+FastCharge_000030_CH30,EL150800460449,Prim. Test,,False,True
+FastCharge_000034_CH27,EL150800460466,Train,,False,True
+FastCharge_000011_CH26,EL150800460604,Train,,False,True
+FastCharge_000060_CH29,EL150800463208,Train,,False,True
+FastCharge_000073_CH35,EL150800460492,Prim. Test,,False,True
+FastCharge_000040_CH32,EL150800460608,Train,,False,True
+FastCharge_000027_CH31,EL150800460527,Prim. Test,,False,True
+FastCharge_000072_CH34,EL150800460641,Train,,False,True
+FastCharge_000059_CH33,EL150800460631,Prim. Test,,False,True
+FastCharge_000042_CH36,EL150800460628,Train,,False,True
+FastCharge_000049_CH37,EL150800460528,Prim. Test,,False,True
+FastCharge_000068_CH38,EL150800460511,Train,,False,True
+FastCharge_000061_CH43,EL150800460473,Prim. Test,,False,True
+FastCharge_000064_CH39,EL150800460649,Prim. Test,,False,True
+FastCharge_000052_CH41,EL150800460526,Prim. Test,,False,True
+FastCharge_000071_CH40,EL150800460627,Train,,False,True
+FastCharge_000053_CH42,EL150800460513,Train,,False,True
+FastCharge_000070_CH46,EL150800460613,Train,,False,True
+FastCharge_000024_CH45,EL150800460474,Prim. Test,,False,True
+FastCharge_000036_CH48,EL150800460599,Prim. Test,,False,True
+FastCharge_000010_CH44,EL150800460498,Train,,False,True
+FastCharge_000062_CH47,EL150800460678,Prim. Test,,False,True
+FastCharge_000001_CH38,EL150800737234,Sec. test,,False,True
+FastCharge_000001_CH30,EL150800737366,Sec. test,,False,True
+FastCharge_000002_CH18,EL150800737233,Sec. test,,False,True
+FastCharge_000002_CH47,EL150800737334,Sec. test,,False,True
+FastCharge_000001_CH16,EL150800737229,Sec. test,,False,True
+FastCharge_000006_CH11,EL150800737313,Sec. test,,False,True
+FastCharge_000002_CH2,EL150800737315,Sec. test,,False,True
+FastCharge_000006_CH19,EL150800737270,Sec. test,,False,True
+FastCharge_000002_CH42,EL150800737304,Sec. test,,False,True
+FastCharge_000006_CH27,EL150800737378,Sec. test,,False,True
+FastCharge_000002_CH10,EL150800737329,Sec. test,,False,True
+FastCharge_000002_CH34,EL150800737368,Sec. test,,False,True
+FastCharge_000017_CH9,EL150800739484,Sec. test,,False,True
+FastCharge_000006_CH3,EL150800737380,Sec. test,,False,True
+FastCharge_000017_CH17,EL150800737307,Sec. test,,False,True
+FastCharge_000015_CH4,EL150800737390,Sec. test,,False,True
+FastCharge_000015_CH44,EL150800739477,Sec. test,,False,True
+FastCharge_000015_CH36,EL150800737287,Sec. test,,False,True
+FastCharge_000015_CH28,EL150800737274,Sec. test,,False,True
+FastCharge_000015_CH22,EL150800737319,Sec. test,,False,True
+FastCharge_000015_CH20,EL150800737276,Sec. test,,False,True
+FastCharge_000015_CH14,EL150800739476,Sec. test,,False,True
+FastCharge_000012_CH5,EL150800739495,Sec. test,,False,True
+FastCharge_000012_CH45,EL150800737365,Sec. test,,False,True
+FastCharge_000006_CH35,EL150800737259,Sec. test,,False,True
+FastCharge_000012_CH37,EL150800737251,Sec. test,,False,True
+FastCharge_000012_CH23,EL150800737387,Sec. test,,False,True
+FastCharge_000012_CH21,EL150800737314,Sec. test,,False,True
+FastCharge_000012_CH15,EL150800737213,Sec. test,,False,True
+FastCharge_000012_CH13,EL150800737280,Sec. test,,False,True
+FastCharge_000007_CH39,EL150800737320,Sec. test,,False,True
+FastCharge_000007_CH24,EL150800737386,Sec. test,,False,True
+FastCharge_000017_CH25,EL150800737345,Sec. test,,False,True
+FastCharge_000006_CH48,EL150800737361,Sec. test,,False,True
+FastCharge_000006_CH43,EL150800737350,Sec. test,,False,True
+FastCharge_000050_CH32,EL150800737285,Sec. test,,False,True
+FastCharge_000050_CH40,EL150800737279,Sec. test,,False,True
+FastCharge_000012_CH29,EL150800737275,Sec. test,,False,True
+FastCharge_000006_CH8,EL150800737369,Sec. test,,False,True
+FastCharge_000017_CH1,EL150800737277,Sec. test,,False,True

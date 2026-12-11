@@ -1,0 +1,8 @@
+item,original,external,status,evidence
+chemistry/cell,A123 APR18650M1A LFP/graphite 1.1 Ah,A123 APR18650M1A LFP/graphite 1.1 Ah,compatible,Official MATR project descriptions
+temperature,30 C chamber,30 C chamber,compatible at setpoint,Official MATR project descriptions
+charge policy,72 one- or two-step fast-charge policies,224 six-step fixed 10-minute policies; Batch9 uses 9,different protocol; transfer study required,Official MATR descriptions and frozen Phase 3 protocol
+discharge,4C to 2.0 V,4C to 2.0 V (portal level),provisionally compatible,Official MATR descriptions; cell schedules not crosschecked
+cycle indexing,local processed cycle index 10 and 100,MAT summary starts at 1; portal reports first inconsistent cycle removed,mapping unresolved,MAT summary and official Batch9 notes
+lifetime endpoint,first Qdis < 0.88 Ah,cycled to failure; exact stored endpoint not verified,unverified,Official Batch9 notes; outcome values sealed
+voltage grid,"1,000 points 2.8–3.5 V","stored Vdlin: 1,000 points 2.0–3.5 V",re-interpolation required,Local extraction notebook and MAT Vdlin

@@ -1,0 +1,7 @@
+feature,raw_fields,status,reason
+log_variance,"cycles/V, cycles/Qd, cycles/Qdlin, batch/Vdlin",not reproduced,External stored grid differs; exact local 2.8–3.5 V interpolation and cycle labels not verified
+energy_efficiency_mean,"cycles/I, cycles/V, cycles/t",not reproduced,No energy summary; time unit and phase segmentation/integration equivalence unverified
+energy_efficiency_median,"cycles/I, cycles/V, cycles/t",not reproduced,Same energy reconstruction gate as mean
+coulombic_efficiency_mean,"summary/QDischarge, summary/QCharge",not reproduced,Cycle label mapping and phase conventions not locked
+voltage_efficiency_mean,"summary/QDischarge, summary/QCharge; cycles/I,V,t",not reproduced,Requires verified energy integration and capacities
+seven-feature Lasso,all seven frozen fields,not reproduced,Resistance pulse timing and other measurements not confirmed equivalent

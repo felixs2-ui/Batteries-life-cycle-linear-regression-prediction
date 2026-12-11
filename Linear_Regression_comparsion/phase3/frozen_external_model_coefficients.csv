@@ -1,0 +1,9 @@
+model,term,coefficient,training_n,target
+primary_baseline,intercept,1.5100293773654496,40,log10(cycle_life)
+primary_baseline,log_variance,-0.37543935196552936,40,log10(cycle_life)
+primary_two_predictor,intercept,-5.235155642495853,40,log10(cycle_life)
+primary_two_predictor,log_variance,-0.28304783412782414,40,log10(cycle_life)
+primary_two_predictor,energy_efficiency_mean,8.091617266735117,40,log10(cycle_life)
+secondary_median_sensitivity,intercept,-5.981488994974708,40,log10(cycle_life)
+secondary_median_sensitivity,log_variance,-0.27272569745696296,40,log10(cycle_life)
+secondary_median_sensitivity,energy_efficiency_median,8.985590650113041,40,log10(cycle_life)

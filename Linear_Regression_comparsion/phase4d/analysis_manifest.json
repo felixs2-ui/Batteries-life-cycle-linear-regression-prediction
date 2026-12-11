@@ -1,0 +1,27 @@
+{
+  "phase": "4D.0\u20134D.2",
+  "decision": "source model development blocked; external evaluation sealed",
+  "protocol_sha256": "d6fe22e30cc6c04d6536b0aa7a7f67993244c85f5169e52f83f2a743e51f681e",
+  "pre_outcome_protocol_sha256": "d6fe22e30cc6c04d6536b0aa7a7f67993244c85f5169e52f83f2a743e51f681e",
+  "source_raw_sha256": "9d928ab978f0e3c70b31cb833a749fedd35094d01af76475d69b40aa3497f5ba",
+  "external_raw_sha256": "9604dfd58926a99d8aece76e1c407defb7359190edcc21e4d4dd217a726882af",
+  "source_mat_rows": 46,
+  "source_feature_eligible": 45,
+  "source_observed_endpoints": 0,
+  "external_mat_rows": 45,
+  "external_feature_eligible": 45,
+  "external_lifetime_access": false,
+  "external_predictions_generated": false,
+  "source_models_fitted": false,
+  "reason": "all Batch 1 records lack an observed first crossing below 0.88 Ah",
+  "random_seed_reserved": 20261207,
+  "code_sha256": {
+    "harmonized_features.py": "61ecc58fb521cd100e1f7a9ce0f75f166e963c3442b8d052ec530e19aa2e11e5",
+    "source_model_development.py": "d40c4c3d6a73b5ecca4136a0d7a8ff498609bf0d465d97f735530534186df420",
+    "make_notebooks.py": "f03aa8916a97c0e1d79182abc5dd7294eb60ef7f3f297ff4037e7995a71f19c0"
+  },
+  "prior_frozen_coefficients_sha256": "453963a32bfcbc24d8e1dd44a1d941a92a74ebbafbb7e14d1587d70003313a4f",
+  "prior_phase4c_protocol_sha256": "c77175e60e3a592e30994ba31cace535963b1a854a75ccb39a4c0d384112660f",
+  "pre_outcome_feature_lock_sha256": "701f944c11dde403a674ddaf5879162bf7fae4fe6dd191c08c7473c07d520d00",
+  "incidental_external_exposure": "prior portal plots, two terminal 0.0 Ah entries, and candidate predictor distributions disclosed; no new external outcome access"
+}

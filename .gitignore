@@ -1,9 +1,19 @@
-#ignore data folder
+# Raw and intermediate battery data
 Data/
+*.mat
+*.pkl
+curve_csv/
+summary_csv/
+/Linear_Regression_comparsion/phase4d/harmonized_v2_cycle_energy.csv
 
-#ignore Matlab files
-*.asv
+# Local reference and notes
+/Git-Data-driven prediction of battery cycle life before capacity degradation.pdf
+/learing note.docx
 
-#ignore jupyter notebook files
-.ipynb_checkpoints/
+# Editor, Python, and OS artifacts
 __pycache__/
+.ipynb_checkpoints/
+*.asv
+*.pyc
+.DS_Store
+Thumbs.db

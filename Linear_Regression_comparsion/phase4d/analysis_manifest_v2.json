@@ -1,0 +1,49 @@
+{
+  "version": 2,
+  "phase": "4D.2",
+  "source_batches": [
+    1,
+    2,
+    3
+  ],
+  "primary_training_n": 43,
+  "external_lifetime_access": false,
+  "source_models_frozen": true,
+  "ready_for_phase4d3": true,
+  "source_mat_sha256": {
+    "2017-05-12": "9d928ab978f0e3c70b31cb833a749fedd35094d01af76475d69b40aa3497f5ba",
+    "2017-06-30": "63ab200d09ecb237fee5ef3a5c5db76e3212e3206a0bd92f769e1427fed338b8",
+    "2018-04-12": "62c30e413b63e6144720e016deed3661fac8468641794a5807b123fe84717998"
+  },
+  "sha256_by_file": {
+    "HARMONIZED_TRANSFER_PROTOCOL_V2.md": "47b2442803eeb53b6ae42d848f61b5c2202119a443f6df03dad4c0e57e3af337",
+    "harmonized_features_v2.py": "8ed75f01ae255b8f5b8588dd162052a53ef131ee0c91a7e2df93ef2d90dacff9",
+    "harmonized_source_v2_features.csv": "b2085998d1714f37b5124c98f92df355f82a20411a123aec9c6007aaaa7ef077",
+    "harmonized_external_v2_early_features.csv": "4290864344bc521079e4ca5e6a42bdbc5f4ff70971cb68c8e902e4dd8027bd3f",
+    "harmonized_v2_measurement_quality_audit.csv": "49b223f1b2dea84165e9c9e4fafbf3642b64f147f9b8b96daf0ee1187d8d9503",
+    "harmonized_v2_cycle_energy.csv": "659204032c37515736fb5f8beefe995b5af0f541e07abf30c3f0466c8eb452de",
+    "harmonized_v2_cohort_manifest.csv": "9d3d0119e4f9568b7fa5cced6a50d29016adb8233d78f5bb6720e099d4dedae0",
+    "../phase4c/reconstruct_features.py": "d0721170ae9affdc8a2cb9af25c9771840aaf52b5833b8c678a92a7b6d5b91da",
+    "pre_outcome_feature_lock_v2.json": "7bc573ad58569b188cbd2e5f03470fd1d0b8b207e5be03969aa0d68ed6240bdd",
+    "source_model_development_v2.py": "94df3ce225c67b3515648f878fa3fe425bd3836235f0e83bd160cb33d4348b41",
+    "audit_source_batches.py": "8632eff264b70987fdf79113a3aa2bcd49678977a4eb539ab2f1bdf3271696b4",
+    "../phase3/frozen_external_model_coefficients.csv": "453963a32bfcbc24d8e1dd44a1d941a92a74ebbafbb7e14d1587d70003313a4f",
+    "21_harmonized_v2_source_model_development.ipynb": "a0ff8e79bbc95f4c1f2f7bd9bc986eb320762b3ff2380c4ed6cf2689c0b9a7b9",
+    "RESEARCH_REPORT_PHASE4D_2_V2.md": "c76d718be6e469261abb58adf38ab1c3b40107c7cdd7fab223c465b1cfa6a2b1",
+    "HARMONIZED_TRANSFER_READINESS_V2.md": "3ed8f3a9357ef966961f5d3c5288f79650ef3cf250a3ba20a7cc22d4134822d7",
+    "harmonized_v2_source_endpoint_audit.csv": "79317aec7ec15d28c512357ac0c93af04f3538258345f6358abdb1dca2d7d40e",
+    "harmonized_v2_frozen_training_manifest.csv": "6668a0447c49897027e058578468c32aceae9f393a50f71edf6f32ce41cb131c",
+    "harmonized_v2_frozen_model_coefficients.csv": "a6990a026eddde2d260a4d493c799dd4422768cad1bed88619bbb9fc38ea924d",
+    "harmonized_v2_model_comparison.csv": "9fb64f2fc5eb03727fb384a4806b8b97d64fdbbb5ec32b5917e7ff008545102b",
+    "harmonized_v2_predictor_diagnostics.csv": "8faeadeb2cf42de420a8b54bb45e7dfcb5c6afb1342ad908393b7faba1c83582",
+    "harmonized_v2_residual_influence_diagnostics.csv": "f5a763ccdf88a6203eb63c949de11ea8962b0fa177ca302f726760a9c12c3c56",
+    "harmonized_v2_training_oof_predictions.csv": "c466b45ba4ece77b4ae9ff57fd6dd91f5ef899641763dd6ae471e0c168dff198",
+    "harmonized_v2_paired_oof_difference.csv": "9203f98f42dc24be588dbad59bbc098541dc610d6387358137b5de0d00084bf5",
+    "harmonized_v2_policy_group_cv.csv": "d63bac97b03a2116c9daf163a04154451b9e95b5ce6fc2f734f70f52184d8bac",
+    "harmonized_v2_supporting_efficiency_sensitivity.csv": "921d066b1f00b6985c9e64134b05bf8865053c5bf1dbe3466a2610801d8f17ff",
+    "harmonized_v2_censored_sensitivity.csv": "39450cad6359673d6524a1ac9d58058b8640047e93c2bc310f9b524f5d0b3f9a",
+    "figures/phase4d_v2_source_oof_comparison.png": "242aec7f052479432c8d3f0c5f461044c02683b978dd28dd13d3d57695c8f299",
+    "figures/phase4d_v2_source_residual_diagnostics.png": "71e0fbb88db9ca81d2ed91b029f471f9a501e61773ca6daf4d6fe36c9fc012bf",
+    "figures/phase4d_v2_censored_sensitivity.png": "86921cc742a57289ed81cdf9a4ed5217c7f7f041e418ff998d07789601bf0554"
+  }
+}

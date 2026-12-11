@@ -1,0 +1,545 @@
+protocol,group,model,cell_id,actual_cycles,predicted_cycles,residual_cycles
+paper split,Train 5-fold OOF,log_variance,FastCharge_000045_CH2,2160,2065.763627030333,94.23637296966717
+paper split,Train 5-fold OOF,log_variance,FastCharge_000044_CH12,559,457.57375596302643,101.42624403697357
+paper split,Train 5-fold OOF,log_variance,FastCharge_000063_CH5,1434,1219.855325314578,214.14467468542193
+paper split,Train 5-fold OOF,log_variance,FastCharge_000025_CH7,1074,981.7396668152013,92.2603331847987
+paper split,Train 5-fold OOF,log_variance,FastCharge_000051_CH16,719,895.2075419435201,-176.20754194352014
+paper split,Train 5-fold OOF,log_variance,FastCharge_000013_CH14,788,1010.4597486822033,-222.45974868220333
+paper split,Train 5-fold OOF,log_variance,FastCharge_000018_CH18,788,588.6302250987416,199.36977490125844
+paper split,Train 5-fold OOF,log_variance,FastCharge_000066_CH25,1017,784.8763156248972,232.1236843751028
+paper split,Train 5-fold OOF,log_variance,FastCharge_000014_CH24,857,809.8553542523389,47.144645747661116
+paper split,Train 5-fold OOF,log_variance,FastCharge_000065_CH33,870,680.7464483829258,189.2535516170742
+paper split,Train 5-fold OOF,log_variance,FastCharge_000039_CH27,860,718.7407617196995,141.25923828030045
+paper split,Train 5-fold OOF,log_variance,FastCharge_000019_CH29,731,608.9060374435304,122.09396255646959
+paper split,Train 5-fold OOF,log_variance,FastCharge_000023_CH37,704,627.6482971627322,76.3517028372678
+paper split,Train 5-fold OOF,log_variance,FastCharge_000057_CH35,709,653.7004391085566,55.299560891443434
+paper split,Train 5-fold OOF,log_variance,FastCharge_000067_CH41,617,507.9429171655638,109.05708283443619
+paper split,Train 5-fold OOF,log_variance,FastCharge_000058_CH45,702,626.6627237629253,75.33727623707466
+paper split,Train 5-fold OOF,log_variance,FastCharge_000003_CH39,742,773.7442040543302,-31.744204054330226
+paper split,Train 5-fold OOF,log_variance,FastCharge_000048_CH43,966,871.3186820991856,94.6813179008144
+paper split,Train 5-fold OOF,log_variance,FastCharge_000008_CH47,616,502.9253543977616,113.07464560223838
+paper split,Train 5-fold OOF,log_variance,FastCharge_000031_CH9,300,262.57246747253527,37.427532527464734
+paper split,Train 5-fold OOF,log_variance,FastCharge_000009_CH7,461,517.3224771099988,-56.32247710999877
+paper split,Train 5-fold OOF,log_variance,FastCharge_000038_CH13,444,473.707828429759,-29.70782842975899
+paper split,Train 5-fold OOF,log_variance,FastCharge_000056_CH11,438,529.7266933613522,-91.7266933613522
+paper split,Train 5-fold OOF,log_variance,FastCharge_000054_CH15,511,434.9138961025964,76.08610389740358
+paper split,Train 5-fold OOF,log_variance,FastCharge_000000_CH19,461,446.315666443791,14.684333556209026
+paper split,Train 5-fold OOF,log_variance,FastCharge_000016_CH17,494,503.0490265491457,-9.049026549145708
+paper split,Train 5-fold OOF,log_variance,FastCharge_000020_CH23,527,548.6874751414754,-21.687475141475375
+paper split,Train 5-fold OOF,log_variance,FastCharge_000022_CH24,468,572.749168971192,-104.74916897119203
+paper split,Train 5-fold OOF,log_variance,FastCharge_000047_CH21,489,550.1317581982207,-61.13175819822072
+paper split,Train 5-fold OOF,log_variance,FastCharge_000034_CH27,477,511.07225490986,-34.07225490986002
+paper split,Train 5-fold OOF,log_variance,FastCharge_000011_CH26,498,665.1315570378455,-167.13155703784548
+paper split,Train 5-fold OOF,log_variance,FastCharge_000060_CH29,483,392.4348118521347,90.56518814786529
+paper split,Train 5-fold OOF,log_variance,FastCharge_000040_CH32,492,610.8981928143537,-118.8981928143537
+paper split,Train 5-fold OOF,log_variance,FastCharge_000072_CH34,520,641.5231402014439,-121.52314020144388
+paper split,Train 5-fold OOF,log_variance,FastCharge_000042_CH36,463,537.1018059251913,-74.10180592519134
+paper split,Train 5-fold OOF,log_variance,FastCharge_000068_CH38,478,566.4834007023613,-88.48340070236134
+paper split,Train 5-fold OOF,log_variance,FastCharge_000071_CH40,459,558.1450112095885,-99.14501120958846
+paper split,Train 5-fold OOF,log_variance,FastCharge_000053_CH42,429,514.6625085946914,-85.66250859469142
+paper split,Train 5-fold OOF,log_variance,FastCharge_000070_CH46,487,633.7010961655818,-146.70109616558182
+paper split,Train 5-fold OOF,log_variance,FastCharge_000010_CH44,462,488.3856149529405,-26.3856149529405
+paper split,Prim. Test,log_variance,FastCharge_000045_CH1,1852,2200.54059873589,-348.54059873588994
+paper split,Prim. Test,log_variance,FastCharge_000044_CH11,534,466.6137897069761,67.38621029302391
+paper split,Prim. Test,log_variance,FastCharge_000063_CH6,1709,1505.681223688083,203.31877631191696
+paper split,Prim. Test,log_variance,FastCharge_000045_CH3,2237,1600.8412912592264,636.1587087407736
+paper split,Prim. Test,log_variance,FastCharge_000029_CH10,636,682.4888778240489,-46.48887782404893
+paper split,Prim. Test,log_variance,FastCharge_000051_CH15,880,884.6532438651105,-4.6532438651105394
+paper split,Prim. Test,log_variance,FastCharge_000014_CH23,862,918.1005743768458,-56.10057437684577
+paper split,Prim. Test,log_variance,FastCharge_000066_CH26,854,858.1090746747656,-4.109074674765566
+paper split,Prim. Test,log_variance,FastCharge_000028_CH20,1054,880.8496536667953,173.15034633320465
+paper split,Prim. Test,log_variance,FastCharge_000039_CH28,917,722.0693810917072,194.9306189082928
+paper split,Prim. Test,log_variance,FastCharge_000065_CH34,842,728.4401633803496,113.55983661965035
+paper split,Prim. Test,log_variance,FastCharge_000019_CH30,757,623.5859698445996,133.41403015540038
+paper split,Prim. Test,log_variance,FastCharge_000046_CH32,1014,859.8938907538894,154.10610924611058
+paper split,Prim. Test,log_variance,FastCharge_000023_CH38,648,627.3226543360314,20.677345663968595
+paper split,Prim. Test,log_variance,FastCharge_000003_CH40,703,679.5619227347798,23.43807726522016
+paper split,Prim. Test,log_variance,FastCharge_000057_CH36,876,679.2596981336069,196.7403018663931
+paper split,Prim. Test,log_variance,FastCharge_000067_CH42,625,536.6475831802468,88.35241681975322
+paper split,Prim. Test,log_variance,FastCharge_000048_CH44,1051,884.3241249236322,166.6758750763678
+paper split,Prim. Test,log_variance,FastCharge_000008_CH48,599,505.2368906664251,93.7631093335749
+paper split,Prim. Test,log_variance,FastCharge_000009_CH8,471,498.11510760932083,-27.11510760932083
+paper split,Prim. Test,log_variance,FastCharge_000009_CH4,495,636.114375020922,-141.114375020922
+paper split,Prim. Test,log_variance,FastCharge_000041_CH10,148,271.0995242114361,-123.09952421143612
+paper split,Prim. Test,log_variance,FastCharge_000035_CH12,335,321.4727748024755,13.527225197524501
+paper split,Prim. Test,log_variance,FastCharge_000043_CH16,561,601.7612895630662,-40.76128956306616
+paper split,Prim. Test,log_variance,FastCharge_000033_CH14,480,587.9482233933337,-107.9482233933337
+paper split,Prim. Test,log_variance,FastCharge_000005_CH18,487,554.9792968718455,-67.97929687184546
+paper split,Prim. Test,log_variance,FastCharge_000032_CH22,513,562.7275420497334,-49.727542049733415
+paper split,Prim. Test,log_variance,FastCharge_000055_CH20,502,659.3310818777878,-157.33108187778782
+paper split,Prim. Test,log_variance,FastCharge_000069_CH25,509,545.1419030709435,-36.1419030709435
+paper split,Prim. Test,log_variance,FastCharge_000021_CH28,458,454.90351606126984,3.0964839387301595
+paper split,Prim. Test,log_variance,FastCharge_000030_CH30,485,536.2022621992488,-51.20226219924882
+paper split,Prim. Test,log_variance,FastCharge_000073_CH35,499,661.9883592869041,-162.98835928690414
+paper split,Prim. Test,log_variance,FastCharge_000027_CH31,481,596.4140376911806,-115.41403769118062
+paper split,Prim. Test,log_variance,FastCharge_000059_CH33,519,535.1664553698116,-16.166455369811615
+paper split,Prim. Test,log_variance,FastCharge_000049_CH37,535,578.1185376261541,-43.11853762615408
+paper split,Prim. Test,log_variance,FastCharge_000061_CH43,466,588.6100451223292,-122.61004512232921
+paper split,Prim. Test,log_variance,FastCharge_000064_CH39,465,567.4130757395365,-102.41307573953645
+paper split,Prim. Test,log_variance,FastCharge_000052_CH41,499,570.0943728363299,-71.09437283632985
+paper split,Prim. Test,log_variance,FastCharge_000024_CH45,457,523.7092415617914,-66.70924156179137
+paper split,Prim. Test,log_variance,FastCharge_000036_CH48,713,958.0168511761591,-245.0168511761591
+paper split,Prim. Test,log_variance,FastCharge_000062_CH47,429,482.83176632732494,-53.83176632732494
+paper split,Sec. test,log_variance,FastCharge_000001_CH38,541,498.6308194801336,42.369180519866404
+paper split,Sec. test,log_variance,FastCharge_000001_CH30,772,624.4899984882932,147.51000151170683
+paper split,Sec. test,log_variance,FastCharge_000002_CH18,828,917.0286776320668,-89.02867763206677
+paper split,Sec. test,log_variance,FastCharge_000002_CH47,1935,1154.464930370153,780.5350696298469
+paper split,Sec. test,log_variance,FastCharge_000001_CH16,667,538.9838654048675,128.01613459513248
+paper split,Sec. test,log_variance,FastCharge_000006_CH11,1063,1066.3243155842233,-3.3243155842233136
+paper split,Sec. test,log_variance,FastCharge_000002_CH2,813,881.3528932448583,-68.35289324485825
+paper split,Sec. test,log_variance,FastCharge_000006_CH19,1039,821.8350295804032,217.16497041959678
+paper split,Sec. test,log_variance,FastCharge_000002_CH42,1284,1169.611673229573,114.38832677042706
+paper split,Sec. test,log_variance,FastCharge_000006_CH27,1315,1206.2690124138996,108.73098758610035
+paper split,Sec. test,log_variance,FastCharge_000002_CH10,1009,1053.4351737910413,-44.43517379104128
+paper split,Sec. test,log_variance,FastCharge_000002_CH34,825,985.4829301562654,-160.4829301562654
+paper split,Sec. test,log_variance,FastCharge_000017_CH9,1801,1310.7006404799333,490.2993595200667
+paper split,Sec. test,log_variance,FastCharge_000006_CH3,935,905.2716629644942,29.728337035505774
+paper split,Sec. test,log_variance,FastCharge_000017_CH17,1836,1280.231086281776,555.768913718224
+paper split,Sec. test,log_variance,FastCharge_000015_CH4,796,1094.6256010646644,-298.62560106466435
+paper split,Sec. test,log_variance,FastCharge_000015_CH44,1093,1018.9174271378334,74.08257286216656
+paper split,Sec. test,log_variance,FastCharge_000015_CH36,1028,992.1736526840848,35.8263473159152
+paper split,Sec. test,log_variance,FastCharge_000015_CH28,1146,1018.6810597189406,127.31894028105944
+paper split,Sec. test,log_variance,FastCharge_000015_CH22,816,923.6477264058315,-107.64772640583146
+paper split,Sec. test,log_variance,FastCharge_000015_CH20,817,748.1284970127377,68.87150298726226
+paper split,Sec. test,log_variance,FastCharge_000015_CH14,1048,968.6135035465844,79.38649645341559
+paper split,Sec. test,log_variance,FastCharge_000012_CH5,786,1032.288602896041,-246.28860289604108
+paper split,Sec. test,log_variance,FastCharge_000012_CH45,923,1027.5982326595542,-104.59823265955424
+paper split,Sec. test,log_variance,FastCharge_000006_CH35,989,953.9243942104968,35.07560578950324
+paper split,Sec. test,log_variance,FastCharge_000012_CH37,850,946.0337654018061,-96.03376540180614
+paper split,Sec. test,log_variance,FastCharge_000012_CH23,858,840.4564539461057,17.54354605389426
+paper split,Sec. test,log_variance,FastCharge_000012_CH21,932,803.3600075067976,128.63999249320239
+paper split,Sec. test,log_variance,FastCharge_000012_CH15,828,937.5291207436451,-109.52912074364508
+paper split,Sec. test,log_variance,FastCharge_000012_CH13,1115,913.6924805755701,201.30751942442987
+paper split,Sec. test,log_variance,FastCharge_000007_CH39,858,894.5370839456903,-36.537083945690256
+paper split,Sec. test,log_variance,FastCharge_000007_CH24,876,842.8527786404344,33.147221359565606
+paper split,Sec. test,log_variance,FastCharge_000017_CH25,1638,1537.5697005585373,100.4302994414627
+paper split,Sec. test,log_variance,FastCharge_000006_CH48,1156,1294.7067187782243,-138.70671877822429
+paper split,Sec. test,log_variance,FastCharge_000006_CH43,1158,1083.465927090957,74.53407290904306
+paper split,Sec. test,log_variance,FastCharge_000050_CH32,1002,882.7335252739636,119.26647472603645
+paper split,Sec. test,log_variance,FastCharge_000050_CH40,731,729.020924394491,1.9790756055090242
+paper split,Sec. test,log_variance,FastCharge_000012_CH29,1155,953.0360052860285,201.9639947139715
+paper split,Sec. test,log_variance,FastCharge_000006_CH8,940,946.1863932847542,-6.186393284754217
+paper split,Sec. test,log_variance,FastCharge_000017_CH1,1078,1137.595054689506,-59.595054689506014
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000045_CH2,2160,1847.9850655413036,312.0149344586964
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000044_CH12,559,642.0971605920327,-83.09716059203265
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000063_CH5,1434,1284.0246723014466,149.97532769855343
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000025_CH7,1074,1055.7220912417486,18.277908758251442
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000051_CH16,719,886.0105803330681,-167.0105803330681
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000013_CH14,788,1090.59793196493,-302.59793196493
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000018_CH18,788,639.3013489167797,148.69865108322028
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000066_CH25,1017,804.8716603224926,212.12833967750737
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000014_CH24,857,821.9954882468642,35.00451175313583
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000065_CH33,870,735.6553076272536,134.3446923727464
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000039_CH27,860,726.1589845730903,133.84101542690973
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000019_CH29,731,686.0701708233717,44.929829176628346
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000023_CH37,704,657.6108691292216,46.389130870778445
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000057_CH35,709,733.3446233404592,-24.34462334045918
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000067_CH41,617,553.4910394611716,63.50896053882843
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000058_CH45,702,629.4660833297933,72.53391667020674
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000003_CH39,742,764.3217610940899,-22.32176109408988
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000048_CH43,966,868.5025525386928,97.49744746130716
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000008_CH47,616,459.27853809356856,156.72146190643144
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000031_CH9,300,254.04548175527376,45.954518244726245
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000009_CH7,461,504.38529142916303,-43.38529142916303
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000038_CH13,444,544.631951172394,-100.631951172394
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000056_CH11,438,477.98223125004074,-39.98223125004074
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000054_CH15,511,523.6435411800909,-12.643541180090892
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000000_CH19,461,467.2629829012531,-6.26298290125311
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000016_CH17,494,484.3692888453295,9.630711154670507
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000020_CH23,527,539.2023528757892,-12.202352875789188
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000022_CH24,468,538.7890738287621,-70.78907382876207
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000047_CH21,489,514.999407686122,-25.999407686122026
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000034_CH27,477,511.80289837342616,-34.80289837342616
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000011_CH26,498,637.681050864665,-139.68105086466505
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000060_CH29,483,418.9556721306749,64.04432786932512
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000040_CH32,492,547.5657580458903,-55.565758045890334
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000072_CH34,520,558.1644706997116,-38.164470699711615
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000042_CH36,463,530.3531432483128,-67.35314324831279
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000068_CH38,478,460.1434082462078,17.856591753792202
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000071_CH40,459,458.5352990611592,0.46470093884079233
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000053_CH42,429,452.5576508678562,-23.557650867856182
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000070_CH46,487,622.7539293635904,-135.75392936359037
+paper split,Train 5-fold OOF,log_variance + IR100 (primary),FastCharge_000010_CH44,462,412.4417308020108,49.558269197989205
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000045_CH1,1852,2180.588368598995,-328.5883685989952
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000044_CH11,534,612.926274886399,-78.92627488639903
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000063_CH6,1709,1499.4351319019027,209.56486809809735
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000045_CH3,2237,1562.5898025996303,674.4101974003697
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000029_CH10,636,707.7203839387616,-71.72038393876164
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000051_CH15,880,858.2573067826569,21.742693217343117
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000014_CH23,862,920.9401896675803,-58.940189667580285
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000066_CH26,854,879.4192094667426,-25.419209466742586
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000028_CH20,1054,868.4461645828857,185.55383541711433
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000039_CH28,917,749.8124305485399,167.18756945146015
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000065_CH34,842,806.3909464575601,35.60905354243994
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000019_CH30,757,657.9437062682019,99.05629373179806
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000046_CH32,1014,850.5648769014458,163.4351230985542
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000023_CH38,648,652.0336871836605,-4.033687183660504
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000003_CH40,703,662.3498719539425,40.65012804605749
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000057_CH36,876,674.6910776813633,201.30892231863675
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000067_CH42,625,548.1483432647914,76.85165673520862
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000048_CH44,1051,883.1697373982729,167.8302626017271
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000008_CH48,599,517.2092666093505,81.7907333906495
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000009_CH8,471,464.7023776934511,6.297622306548874
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000009_CH4,495,609.2467511815422,-114.24675118154221
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000041_CH10,148,287.9943444994576,-139.9943444994576
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000035_CH12,335,352.3026415642537,-17.30264156425369
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000043_CH16,561,539.9817574373228,21.018242562677187
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000033_CH14,480,595.214410481655,-115.21441048165502
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000005_CH18,487,544.4476767934223,-57.44767679342226
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000032_CH22,513,560.5500898981486,-47.5500898981486
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000055_CH20,502,610.4804171976192,-108.4804171976192
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000069_CH25,509,531.4101376990089,-22.410137699008942
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000021_CH28,458,515.1392582558311,-57.13925825583112
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000030_CH30,485,532.1695140932871,-47.16951409328715
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000073_CH35,499,607.0177545441353,-108.0177545441353
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000027_CH31,481,552.3939979425494,-71.39399794254939
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000059_CH33,519,477.5815040758671,41.41849592413291
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000049_CH37,535,353.1168797839406,181.8831202160594
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000061_CH43,466,559.3926041329518,-93.39260413295176
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000064_CH39,465,501.04627021687804,-36.04627021687804
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000052_CH41,499,557.7458100410382,-58.745810041038226
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000024_CH45,457,464.5234626351921,-7.523462635192118
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000036_CH48,713,921.9293883546662,-208.92938835466623
+paper split,Prim. Test,log_variance + IR100 (primary),FastCharge_000062_CH47,429,417.33210123718743,11.66789876281257
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000001_CH38,541,820.9547790089156,-279.9547790089156
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000001_CH30,772,937.0127450667637,-165.01274506676373
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000002_CH18,828,1155.2662150237268,-327.2662150237268
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000002_CH47,1935,1318.4744186859627,616.5255813140373
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000001_CH16,667,853.8036107333542,-186.80361073335416
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000006_CH11,1063,1376.559786953414,-313.559786953414
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000002_CH2,813,1100.9796189769302,-287.97961897693017
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000006_CH19,1039,950.8679584537769,88.13204154622315
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000002_CH42,1284,1440.017745158293,-156.0177451582931
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000006_CH27,1315,1482.2616373886915,-167.2616373886915
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000002_CH10,1009,1318.9699581864304,-309.9699581864304
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000002_CH34,825,1178.5356650811505,-353.53566508115046
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000017_CH9,1801,1536.1167725326097,264.88322746739027
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000006_CH3,935,1083.3671515072538,-148.36715150725377
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000017_CH17,1836,1538.031624458736,297.9683755412641
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000015_CH4,796,1357.0690383399176,-561.0690383399176
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000015_CH44,1093,1250.672438091355,-157.67243809135493
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000015_CH36,1028,1177.4787278377864,-149.47872783778644
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000015_CH28,1146,1317.103048871334,-171.10304887133407
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000015_CH22,816,1190.97584675201,-374.97584675201006
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000015_CH20,817,909.9570414700407,-92.95704147004074
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000015_CH14,1048,1233.1253127276266,-185.12531272762658
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000012_CH5,786,820.5296543363727,-34.52965433637269
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000012_CH45,923,1305.1969893733633,-382.1969893733633
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000006_CH35,989,1125.2322364353747,-136.23223643537472
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000012_CH37,850,1242.4572719616708,-392.4572719616708
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000012_CH23,858,1012.7296506393127,-154.7296506393127
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000012_CH21,932,900.0381262958065,31.961873704193522
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000012_CH15,828,1190.26681842358,-362.26681842357993
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000012_CH13,1115,1186.0412077429478,-71.04120774294779
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000007_CH39,858,1208.4338840904634,-350.4338840904634
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000007_CH24,876,1055.6991358739097,-179.69913587390965
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000017_CH25,1638,1879.64558197815,-241.64558197814995
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000006_CH48,1156,1535.3793941358713,-379.3793941358713
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000006_CH43,1158,1342.9178177550214,-184.91781775502136
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000050_CH32,1002,1040.269045037485,-38.26904503748506
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000050_CH40,731,837.5498266281195,-106.54982662811949
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000012_CH29,1155,1155.9571529501577,-0.9571529501577061
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000006_CH8,940,1130.5800851004792,-190.5800851004792
+paper split,Sec. test,log_variance + IR100 (primary),FastCharge_000017_CH1,1078,1391.8681621760356,-313.86816217603564
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000045_CH2,2160,2036.9711532061017,123.02884679389831
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000044_CH12,559,459.83924799210376,99.16075200789624
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000063_CH5,1434,1237.688242912924,196.3117570870761
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000025_CH7,1074,966.0369797689016,107.96302023109843
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000051_CH16,719,895.8863972982655,-176.88639729826548
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000013_CH14,788,1002.4746651202653,-214.47466512026529
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000018_CH18,788,590.1476934951368,197.85230650486324
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000066_CH25,1017,783.331120973676,233.66887902632402
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000014_CH24,857,812.9795317863845,44.02046821361546
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000065_CH33,870,683.845723580089,186.15427641991096
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000039_CH27,860,714.2582906795723,145.74170932042773
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000019_CH29,731,614.1560256126751,116.84397438732492
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000023_CH37,704,630.5332186740378,73.46678132596219
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000057_CH35,709,657.8617895034863,51.13821049651369
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000067_CH41,617,502.40932464107465,114.59067535892535
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000058_CH45,702,630.3098738164516,71.69012618354839
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000003_CH39,742,774.547906205983,-32.547906205983054
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000048_CH43,966,876.9726763523561,89.02732364764393
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000008_CH47,616,495.8182332281846,120.18176677181538
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000031_CH9,300,266.2883776993356,33.711622300664374
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000009_CH7,461,525.3625714969553,-64.3625714969553
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000038_CH13,444,411.7432013124394,32.256798687560604
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000056_CH11,438,529.4173768390477,-91.41737683904773
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000054_CH15,511,380.7126132970797,130.2873867029203
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000000_CH19,461,432.6153636742625,28.384636325737517
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000016_CH17,494,498.0951722736929,-4.095172273692924
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000020_CH23,527,544.3941591530402,-17.394159153040164
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000022_CH24,468,572.5400283413819,-104.54002834138191
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000047_CH21,489,556.5414872654121,-67.54148726541212
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000034_CH27,477,497.53683024889284,-20.53683024889284
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000011_CH26,498,704.2195804468984,-206.21958044689836
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000060_CH29,483,388.3519888299336,94.64801117006641
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000040_CH32,492,632.1512099998382,-140.15120999983822
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000072_CH34,520,652.056373738157,-132.05637373815705
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000042_CH36,463,531.4798954353003,-68.47989543530025
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000068_CH38,478,599.7994169361632,-121.7994169361632
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000071_CH40,459,610.8890814570219,-151.88908145702192
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000053_CH42,429,516.4989929023909,-87.49899290239091
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000070_CH46,487,637.5230314745479,-150.5230314745479
+paper split,Train 5-fold OOF,log_variance + delta IR (exploratory),FastCharge_000010_CH44,462,492.0875946991902,-30.08759469919022
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000045_CH1,1852,2167.4082326441294,-315.4082326441294
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000044_CH11,534,458.706733256001,75.29326674399903
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000063_CH6,1709,1493.220867525319,215.7791324746811
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000045_CH3,2237,1592.31437927653,644.68562072347
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000029_CH10,636,676.7369891638076,-40.73698916380761
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000051_CH15,880,884.0872424405168,-4.087242440516775
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000014_CH23,862,920.0138743996324,-58.013874399632414
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000066_CH26,854,858.4029360622627,-4.402936062262711
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000028_CH20,1054,878.4691342722031,175.53086572779694
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000039_CH28,917,725.4836383414495,191.51636165855052
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000065_CH34,842,732.5359101441875,109.46408985581252
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000019_CH30,757,626.1687918716432,130.83120812835682
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000046_CH32,1014,860.2876972750776,153.71230272492244
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000023_CH38,648,633.3118950579424,14.688104942057635
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000003_CH40,703,684.4170933942271,18.582906605772905
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000057_CH36,876,681.8577378088337,194.1422621911663
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000067_CH42,625,544.710062627879,80.28993737212102
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000048_CH44,1051,887.3451838269028,163.65481617309717
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000008_CH48,599,514.624678632506,84.37532136749405
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000009_CH8,471,490.44179001974965,-19.441790019749646
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000009_CH4,495,631.2367518411405,-136.23675184114052
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000041_CH10,148,262.31128471804715,-114.31128471804715
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000035_CH12,335,324.6588210626385,10.34117893736152
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000043_CH16,561,586.325565607749,-25.325565607749013
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000033_CH14,480,582.0335617073682,-102.03356170736822
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000005_CH18,487,545.6709983235603,-58.6709983235603
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000032_CH22,513,555.8645579157959,-42.8645579157959
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000055_CH20,502,652.2007656229241,-150.2007656229241
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000069_CH25,509,547.7963356336976,-38.796335633697595
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000021_CH28,458,437.8016699645176,20.1983300354824
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000030_CH30,485,536.031288871758,-51.031288871757965
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000073_CH35,499,658.0518446769099,-159.05184467690992
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000027_CH31,481,590.7327187185756,-109.7327187185756
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000059_CH33,519,547.791644522474,-28.79164452247403
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000049_CH37,535,584.1585354087575,-49.15853540875753
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000061_CH43,466,589.0081455745236,-123.00814557452361
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000064_CH39,465,573.4517858886657,-108.45178588866565
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000052_CH41,499,564.7796506429853,-65.7796506429853
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000024_CH45,457,531.9563966702467,-74.9563966702467
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000036_CH48,713,923.6174643335776,-210.61746433357757
+paper split,Prim. Test,log_variance + delta IR (exploratory),FastCharge_000062_CH47,429,495.80673999085195,-66.80673999085195
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000001_CH38,541,512.2954156512926,28.704584348707385
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000001_CH30,772,630.7158089068807,141.28419109311926
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000002_CH18,828,905.6619307700535,-77.66193077005346
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000002_CH47,1935,1138.0205047760905,796.9794952239095
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000001_CH16,667,548.091439190129,118.908560809871
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000006_CH11,1063,1060.8410944838063,2.1589055161937267
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000002_CH2,813,877.3635783718079,-64.36357837180788
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000006_CH19,1039,818.9676066396191,220.03239336038087
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000002_CH42,1284,1153.6255459570286,130.37445404297137
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000006_CH27,1315,1182.2893236928167,132.71067630718335
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000002_CH10,1009,1041.8823049187774,-32.882304918777436
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000002_CH34,825,977.6645709208526,-152.6645709208526
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000017_CH9,1801,1291.1413126073671,509.8586873926329
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000006_CH3,935,898.5072309997437,36.49276900025632
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000017_CH17,1836,1266.57753190435,569.42246809565
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000015_CH4,796,1067.8311775707127,-271.8311775707127
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000015_CH44,1093,1008.8833848340222,84.1166151659778
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000015_CH36,1028,985.2831445609595,42.7168554390405
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000015_CH28,1146,1010.3305399440281,135.66946005597185
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000015_CH22,816,907.1589666498343,-91.15896664983427
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000015_CH20,817,743.2919278932924,73.70807210670762
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000015_CH14,1048,959.7933435959416,88.20665640405844
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000012_CH5,786,1023.7598286289556,-237.75982862895557
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000012_CH45,923,1017.8652080002515,-94.86520800025153
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000006_CH35,989,948.6331211638727,40.366878836127285
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000012_CH37,850,940.117591641967,-90.11759164196701
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000012_CH23,858,833.0033681699297,24.996631830070328
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000012_CH21,932,798.3660955062962,133.63390449370377
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000012_CH15,828,928.3176358641292,-100.31763586412922
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000012_CH13,1115,911.7631006087537,203.2368993912463
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000007_CH39,858,878.7128815225564,-20.71288152255636
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000007_CH24,876,833.79569289904,42.20430710096002
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000017_CH25,1638,1510.7466153430848,127.25338465691516
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000006_CH48,1156,1273.954122866374,-117.95412286637406
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000006_CH43,1158,1071.4267571464907,86.57324285350933
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000050_CH32,1002,873.7537783673986,128.24622163260142
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000050_CH40,731,728.5343076450625,2.4656923549374596
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000012_CH29,1155,945.7720843832642,209.2279156167358
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000006_CH8,940,936.3475983366556,3.652401663344449
+paper split,Sec. test,log_variance + delta IR (exploratory),FastCharge_000017_CH1,1078,1124.057780488782,-46.0577804887821
+paper split,Prim. Test,Train median baseline,FastCharge_000045_CH1,1852,523.4999999999999,1328.5
+paper split,Prim. Test,Train median baseline,FastCharge_000044_CH11,534,523.4999999999999,10.500000000000114
+paper split,Prim. Test,Train median baseline,FastCharge_000063_CH6,1709,523.4999999999999,1185.5
+paper split,Prim. Test,Train median baseline,FastCharge_000045_CH3,2237,523.4999999999999,1713.5
+paper split,Prim. Test,Train median baseline,FastCharge_000029_CH10,636,523.4999999999999,112.50000000000011
+paper split,Prim. Test,Train median baseline,FastCharge_000051_CH15,880,523.4999999999999,356.5000000000001
+paper split,Prim. Test,Train median baseline,FastCharge_000014_CH23,862,523.4999999999999,338.5000000000001
+paper split,Prim. Test,Train median baseline,FastCharge_000066_CH26,854,523.4999999999999,330.5000000000001
+paper split,Prim. Test,Train median baseline,FastCharge_000028_CH20,1054,523.4999999999999,530.5000000000001
+paper split,Prim. Test,Train median baseline,FastCharge_000039_CH28,917,523.4999999999999,393.5000000000001
+paper split,Prim. Test,Train median baseline,FastCharge_000065_CH34,842,523.4999999999999,318.5000000000001
+paper split,Prim. Test,Train median baseline,FastCharge_000019_CH30,757,523.4999999999999,233.5000000000001
+paper split,Prim. Test,Train median baseline,FastCharge_000046_CH32,1014,523.4999999999999,490.5000000000001
+paper split,Prim. Test,Train median baseline,FastCharge_000023_CH38,648,523.4999999999999,124.50000000000011
+paper split,Prim. Test,Train median baseline,FastCharge_000003_CH40,703,523.4999999999999,179.5000000000001
+paper split,Prim. Test,Train median baseline,FastCharge_000057_CH36,876,523.4999999999999,352.5000000000001
+paper split,Prim. Test,Train median baseline,FastCharge_000067_CH42,625,523.4999999999999,101.50000000000011
+paper split,Prim. Test,Train median baseline,FastCharge_000048_CH44,1051,523.4999999999999,527.5000000000001
+paper split,Prim. Test,Train median baseline,FastCharge_000008_CH48,599,523.4999999999999,75.50000000000011
+paper split,Prim. Test,Train median baseline,FastCharge_000009_CH8,471,523.4999999999999,-52.499999999999886
+paper split,Prim. Test,Train median baseline,FastCharge_000009_CH4,495,523.4999999999999,-28.499999999999886
+paper split,Prim. Test,Train median baseline,FastCharge_000041_CH10,148,523.4999999999999,-375.4999999999999
+paper split,Prim. Test,Train median baseline,FastCharge_000035_CH12,335,523.4999999999999,-188.4999999999999
+paper split,Prim. Test,Train median baseline,FastCharge_000043_CH16,561,523.4999999999999,37.500000000000114
+paper split,Prim. Test,Train median baseline,FastCharge_000033_CH14,480,523.4999999999999,-43.499999999999886
+paper split,Prim. Test,Train median baseline,FastCharge_000005_CH18,487,523.4999999999999,-36.499999999999886
+paper split,Prim. Test,Train median baseline,FastCharge_000032_CH22,513,523.4999999999999,-10.499999999999886
+paper split,Prim. Test,Train median baseline,FastCharge_000055_CH20,502,523.4999999999999,-21.499999999999886
+paper split,Prim. Test,Train median baseline,FastCharge_000069_CH25,509,523.4999999999999,-14.499999999999886
+paper split,Prim. Test,Train median baseline,FastCharge_000021_CH28,458,523.4999999999999,-65.49999999999989
+paper split,Prim. Test,Train median baseline,FastCharge_000030_CH30,485,523.4999999999999,-38.499999999999886
+paper split,Prim. Test,Train median baseline,FastCharge_000073_CH35,499,523.4999999999999,-24.499999999999886
+paper split,Prim. Test,Train median baseline,FastCharge_000027_CH31,481,523.4999999999999,-42.499999999999886
+paper split,Prim. Test,Train median baseline,FastCharge_000059_CH33,519,523.4999999999999,-4.499999999999886
+paper split,Prim. Test,Train median baseline,FastCharge_000049_CH37,535,523.4999999999999,11.500000000000114
+paper split,Prim. Test,Train median baseline,FastCharge_000061_CH43,466,523.4999999999999,-57.499999999999886
+paper split,Prim. Test,Train median baseline,FastCharge_000064_CH39,465,523.4999999999999,-58.499999999999886
+paper split,Prim. Test,Train median baseline,FastCharge_000052_CH41,499,523.4999999999999,-24.499999999999886
+paper split,Prim. Test,Train median baseline,FastCharge_000024_CH45,457,523.4999999999999,-66.49999999999989
+paper split,Prim. Test,Train median baseline,FastCharge_000036_CH48,713,523.4999999999999,189.5000000000001
+paper split,Prim. Test,Train median baseline,FastCharge_000062_CH47,429,523.4999999999999,-94.49999999999989
+paper split,Sec. test,Train median baseline,FastCharge_000001_CH38,541,523.4999999999999,17.500000000000114
+paper split,Sec. test,Train median baseline,FastCharge_000001_CH30,772,523.4999999999999,248.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000002_CH18,828,523.4999999999999,304.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000002_CH47,1935,523.4999999999999,1411.5
+paper split,Sec. test,Train median baseline,FastCharge_000001_CH16,667,523.4999999999999,143.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000006_CH11,1063,523.4999999999999,539.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000002_CH2,813,523.4999999999999,289.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000006_CH19,1039,523.4999999999999,515.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000002_CH42,1284,523.4999999999999,760.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000006_CH27,1315,523.4999999999999,791.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000002_CH10,1009,523.4999999999999,485.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000002_CH34,825,523.4999999999999,301.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000017_CH9,1801,523.4999999999999,1277.5
+paper split,Sec. test,Train median baseline,FastCharge_000006_CH3,935,523.4999999999999,411.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000017_CH17,1836,523.4999999999999,1312.5
+paper split,Sec. test,Train median baseline,FastCharge_000015_CH4,796,523.4999999999999,272.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000015_CH44,1093,523.4999999999999,569.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000015_CH36,1028,523.4999999999999,504.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000015_CH28,1146,523.4999999999999,622.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000015_CH22,816,523.4999999999999,292.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000015_CH20,817,523.4999999999999,293.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000015_CH14,1048,523.4999999999999,524.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000012_CH5,786,523.4999999999999,262.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000012_CH45,923,523.4999999999999,399.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000006_CH35,989,523.4999999999999,465.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000012_CH37,850,523.4999999999999,326.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000012_CH23,858,523.4999999999999,334.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000012_CH21,932,523.4999999999999,408.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000012_CH15,828,523.4999999999999,304.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000012_CH13,1115,523.4999999999999,591.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000007_CH39,858,523.4999999999999,334.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000007_CH24,876,523.4999999999999,352.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000017_CH25,1638,523.4999999999999,1114.5
+paper split,Sec. test,Train median baseline,FastCharge_000006_CH48,1156,523.4999999999999,632.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000006_CH43,1158,523.4999999999999,634.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000050_CH32,1002,523.4999999999999,478.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000050_CH40,731,523.4999999999999,207.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000012_CH29,1155,523.4999999999999,631.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000006_CH8,940,523.4999999999999,416.5000000000001
+paper split,Sec. test,Train median baseline,FastCharge_000017_CH1,1078,523.4999999999999,554.5000000000001
+random 80/20 seed 42,Test,log_variance,FastCharge_000035_CH12,335,305.5212913241634,29.47870867583657
+random 80/20 seed 42,Test,log_variance,FastCharge_000054_CH15,511,410.956500569819,100.04349943018099
+random 80/20 seed 42,Test,log_variance,FastCharge_000063_CH6,1709,1590.078185226599,118.92181477340091
+random 80/20 seed 42,Test,log_variance,FastCharge_000022_CH24,468,562.8717014479954,-94.8717014479954
+random 80/20 seed 42,Test,log_variance,FastCharge_000023_CH37,704,618.8288816416762,85.17111835832384
+random 80/20 seed 42,Test,log_variance,FastCharge_000040_CH32,492,597.711490554486,-105.71149055448598
+random 80/20 seed 42,Test,log_variance,FastCharge_000052_CH41,499,563.4201920235049,-64.42019202350491
+random 80/20 seed 42,Test,log_variance,FastCharge_000051_CH16,719,893.8092977780734,-174.80929777807341
+random 80/20 seed 42,Test,log_variance,FastCharge_000009_CH7,461,508.4648364235887,-47.46483642358868
+random 80/20 seed 42,Test,log_variance,FastCharge_000012_CH21,932,812.7690641720524,119.23093582794763
+random 80/20 seed 42,Test,log_variance,FastCharge_000065_CH33,870,692.7989763675713,177.2010236324287
+random 80/20 seed 42,Test,log_variance,FastCharge_000060_CH29,483,385.41769887617187,97.58230112382813
+random 80/20 seed 42,Test,log_variance,FastCharge_000013_CH14,788,1027.5717364157063,-239.57173641570625
+random 80/20 seed 42,Test,log_variance,FastCharge_000008_CH48,599,495.2212553435304,103.7787446564696
+random 80/20 seed 42,Test,log_variance,FastCharge_000006_CH27,1315,1254.7435197136842,60.256480286315764
+random 80/20 seed 42,Test,log_variance,FastCharge_000012_CH29,1155,975.5120073783547,179.48799262164528
+random 80/20 seed 42,Test,log_variance,FastCharge_000012_CH13,1115,932.5522965810873,182.44770341891274
+random 80/20 seed 42,Test,log_variance,FastCharge_000045_CH2,2160,2169.5866921086727,-9.58669210867265
+random 80/20 seed 42,Test,log_variance,FastCharge_000002_CH42,1284,1214.0521872206175,69.9478127793825
+random 80/20 seed 42,Test,log_variance,FastCharge_000012_CH45,923,1057.25656787401,-134.25656787401
+random 80/20 seed 42,Test,log_variance,FastCharge_000027_CH31,481,591.2509935550484,-110.25099355504835
+random 80/20 seed 42,Test,log_variance,FastCharge_000056_CH11,438,521.7037593121253,-83.70375931212527
+random 80/20 seed 42,Test,log_variance,FastCharge_000067_CH41,617,498.47192803049126,118.52807196950874
+random 80/20 seed 42,Test,log_variance,FastCharge_000068_CH38,478,549.982390261468,-71.98239026146803
+random 80/20 seed 42,Test,log_variance,FastCharge_000041_CH10,148,254.6667368865449,-106.6667368865449
+random 80/20 seed 42,Test,log_variance + IR100 (primary),FastCharge_000035_CH12,335,321.0556722296814,13.94432777031858
+random 80/20 seed 42,Test,log_variance + IR100 (primary),FastCharge_000054_CH15,511,439.81865852415496,71.18134147584504
+random 80/20 seed 42,Test,log_variance + IR100 (primary),FastCharge_000063_CH6,1709,1498.6289407187032,210.37105928129677
+random 80/20 seed 42,Test,log_variance + IR100 (primary),FastCharge_000022_CH24,468,545.8998257972202,-77.89982579722016
+random 80/20 seed 42,Test,log_variance + IR100 (primary),FastCharge_000023_CH37,704,621.5731042586298,82.42689574137023
+random 80/20 seed 42,Test,log_variance + IR100 (primary),FastCharge_000040_CH32,492,568.9840620173004,-76.9840620173004
+random 80/20 seed 42,Test,log_variance + IR100 (primary),FastCharge_000052_CH41,499,553.325673043235,-54.32567304323504
+random 80/20 seed 42,Test,log_variance + IR100 (primary),FastCharge_000051_CH16,719,863.1808958823358,-144.1808958823358
+random 80/20 seed 42,Test,log_variance + IR100 (primary),FastCharge_000009_CH7,461,502.0461537478701,-41.04615374787011
+random 80/20 seed 42,Test,log_variance + IR100 (primary),FastCharge_000012_CH21,932,823.1157045559963,108.88429544400367
+random 80/20 seed 42,Test,log_variance + IR100 (primary),FastCharge_000065_CH33,870,697.7002043072663,172.2997956927337
+random 80/20 seed 42,Test,log_variance + IR100 (primary),FastCharge_000060_CH29,483,397.542987482614,85.45701251738598
+random 80/20 seed 42,Test,log_variance + IR100 (primary),FastCharge_000013_CH14,788,1017.4239318340907,-229.4239318340907
+random 80/20 seed 42,Test,log_variance + IR100 (primary),FastCharge_000008_CH48,599,497.0468908373211,101.95310916267891
+random 80/20 seed 42,Test,log_variance + IR100 (primary),FastCharge_000006_CH27,1315,1286.7394754653021,28.26052453469788
+random 80/20 seed 42,Test,log_variance + IR100 (primary),FastCharge_000012_CH29,1155,1007.3524654140385,147.64753458596147
+random 80/20 seed 42,Test,log_variance + IR100 (primary),FastCharge_000012_CH13,1115,988.1730577134927,126.82694228650735
+random 80/20 seed 42,Test,log_variance + IR100 (primary),FastCharge_000045_CH2,2160,1981.0589068051142,178.94109319488575
+random 80/20 seed 42,Test,log_variance + IR100 (primary),FastCharge_000002_CH42,1284,1247.735987454294,36.26401254570601
+random 80/20 seed 42,Test,log_variance + IR100 (primary),FastCharge_000012_CH45,923,1105.4621686188732,-182.4621686188732
+random 80/20 seed 42,Test,log_variance + IR100 (primary),FastCharge_000027_CH31,481,568.374738728402,-87.37473872840201
+random 80/20 seed 42,Test,log_variance + IR100 (primary),FastCharge_000056_CH11,438,500.3113848527339,-62.31138485273391
+random 80/20 seed 42,Test,log_variance + IR100 (primary),FastCharge_000067_CH41,617,512.800353367618,104.19964663238204
+random 80/20 seed 42,Test,log_variance + IR100 (primary),FastCharge_000068_CH38,478,508.32065154024997,-30.32065154024997
+random 80/20 seed 42,Test,log_variance + IR100 (primary),FastCharge_000041_CH10,148,266.92425218956936,-118.92425218956936
+random 80/20 seed 42,Test,log_variance + delta IR (exploratory),FastCharge_000035_CH12,335,307.4826688111527,27.517331188847322
+random 80/20 seed 42,Test,log_variance + delta IR (exploratory),FastCharge_000054_CH15,511,368.62001317894294,142.37998682105706
+random 80/20 seed 42,Test,log_variance + delta IR (exploratory),FastCharge_000063_CH6,1709,1613.500574682808,95.49942531719194
+random 80/20 seed 42,Test,log_variance + delta IR (exploratory),FastCharge_000022_CH24,468,557.209375095319,-89.20937509531905
+random 80/20 seed 42,Test,log_variance + delta IR (exploratory),FastCharge_000023_CH37,704,643.7930595439942,60.20694045600578
+random 80/20 seed 42,Test,log_variance + delta IR (exploratory),FastCharge_000040_CH32,492,615.4143150702307,-123.41431507023071
+random 80/20 seed 42,Test,log_variance + delta IR (exploratory),FastCharge_000052_CH41,499,547.0060961449273,-48.006096144927255
+random 80/20 seed 42,Test,log_variance + delta IR (exploratory),FastCharge_000051_CH16,719,918.6989015467049,-199.69890154670486
+random 80/20 seed 42,Test,log_variance + delta IR (exploratory),FastCharge_000009_CH7,461,474.30473092502723,-13.30473092502723
+random 80/20 seed 42,Test,log_variance + delta IR (exploratory),FastCharge_000012_CH21,932,808.4381398197378,123.56186018026222
+random 80/20 seed 42,Test,log_variance + delta IR (exploratory),FastCharge_000065_CH33,870,710.4357226131457,159.56427738685431
+random 80/20 seed 42,Test,log_variance + delta IR (exploratory),FastCharge_000060_CH29,483,365.9018441077001,117.09815589229993
+random 80/20 seed 42,Test,log_variance + delta IR (exploratory),FastCharge_000013_CH14,788,1031.9206834267393,-243.9206834267393
+random 80/20 seed 42,Test,log_variance + delta IR (exploratory),FastCharge_000008_CH48,599,521.7299955995726,77.27000440042741
+random 80/20 seed 42,Test,log_variance + delta IR (exploratory),FastCharge_000006_CH27,1315,1215.849284740075,99.15071525992494
+random 80/20 seed 42,Test,log_variance + delta IR (exploratory),FastCharge_000012_CH29,1155,973.0054943943062,181.9945056056938
+random 80/20 seed 42,Test,log_variance + delta IR (exploratory),FastCharge_000012_CH13,1115,944.7120044946362,170.28799550536382
+random 80/20 seed 42,Test,log_variance + delta IR (exploratory),FastCharge_000045_CH2,2160,2207.6214267238415,-47.62142672384152
+random 80/20 seed 42,Test,log_variance + delta IR (exploratory),FastCharge_000002_CH42,1284,1198.3148497622901,85.68515023770988
+random 80/20 seed 42,Test,log_variance + delta IR (exploratory),FastCharge_000012_CH45,923,1051.7401654480925,-128.7401654480925
+random 80/20 seed 42,Test,log_variance + delta IR (exploratory),FastCharge_000027_CH31,481,574.7492182905539,-93.74921829055393
+random 80/20 seed 42,Test,log_variance + delta IR (exploratory),FastCharge_000056_CH11,438,521.2141717639101,-83.21417176391014
+random 80/20 seed 42,Test,log_variance + delta IR (exploratory),FastCharge_000067_CH41,617,519.3693224218506,97.6306775781494
+random 80/20 seed 42,Test,log_variance + delta IR (exploratory),FastCharge_000068_CH38,478,575.0131552977745,-97.01315529777446
+random 80/20 seed 42,Test,log_variance + delta IR (exploratory),FastCharge_000041_CH10,148,222.60285477064934,-74.60285477064934
+random 80/20 seed 42,Test,Train median baseline,FastCharge_000035_CH12,335,778.9999999999998,-443.9999999999998
+random 80/20 seed 42,Test,Train median baseline,FastCharge_000054_CH15,511,778.9999999999998,-267.9999999999998
+random 80/20 seed 42,Test,Train median baseline,FastCharge_000063_CH6,1709,778.9999999999998,930.0000000000002
+random 80/20 seed 42,Test,Train median baseline,FastCharge_000022_CH24,468,778.9999999999998,-310.9999999999998
+random 80/20 seed 42,Test,Train median baseline,FastCharge_000023_CH37,704,778.9999999999998,-74.99999999999977
+random 80/20 seed 42,Test,Train median baseline,FastCharge_000040_CH32,492,778.9999999999998,-286.9999999999998
+random 80/20 seed 42,Test,Train median baseline,FastCharge_000052_CH41,499,778.9999999999998,-279.9999999999998
+random 80/20 seed 42,Test,Train median baseline,FastCharge_000051_CH16,719,778.9999999999998,-59.99999999999977
+random 80/20 seed 42,Test,Train median baseline,FastCharge_000009_CH7,461,778.9999999999998,-317.9999999999998
+random 80/20 seed 42,Test,Train median baseline,FastCharge_000012_CH21,932,778.9999999999998,153.00000000000023
+random 80/20 seed 42,Test,Train median baseline,FastCharge_000065_CH33,870,778.9999999999998,91.00000000000023
+random 80/20 seed 42,Test,Train median baseline,FastCharge_000060_CH29,483,778.9999999999998,-295.9999999999998
+random 80/20 seed 42,Test,Train median baseline,FastCharge_000013_CH14,788,778.9999999999998,9.000000000000227
+random 80/20 seed 42,Test,Train median baseline,FastCharge_000008_CH48,599,778.9999999999998,-179.99999999999977
+random 80/20 seed 42,Test,Train median baseline,FastCharge_000006_CH27,1315,778.9999999999998,536.0000000000002
+random 80/20 seed 42,Test,Train median baseline,FastCharge_000012_CH29,1155,778.9999999999998,376.0000000000002
+random 80/20 seed 42,Test,Train median baseline,FastCharge_000012_CH13,1115,778.9999999999998,336.0000000000002
+random 80/20 seed 42,Test,Train median baseline,FastCharge_000045_CH2,2160,778.9999999999998,1381.0000000000002
+random 80/20 seed 42,Test,Train median baseline,FastCharge_000002_CH42,1284,778.9999999999998,505.0000000000002
+random 80/20 seed 42,Test,Train median baseline,FastCharge_000012_CH45,923,778.9999999999998,144.00000000000023
+random 80/20 seed 42,Test,Train median baseline,FastCharge_000027_CH31,481,778.9999999999998,-297.9999999999998
+random 80/20 seed 42,Test,Train median baseline,FastCharge_000056_CH11,438,778.9999999999998,-340.9999999999998
+random 80/20 seed 42,Test,Train median baseline,FastCharge_000067_CH41,617,778.9999999999998,-161.99999999999977
+random 80/20 seed 42,Test,Train median baseline,FastCharge_000068_CH38,478,778.9999999999998,-300.9999999999998
+random 80/20 seed 42,Test,Train median baseline,FastCharge_000041_CH10,148,778.9999999999998,-630.9999999999998

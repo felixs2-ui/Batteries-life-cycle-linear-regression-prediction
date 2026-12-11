@@ -1,0 +1,15 @@
+pool,physical_category,group_selection_frequency
+full,capacity,0.44
+full,charging_time,0.65
+full,discharge_curve,1.0
+full,efficiency,0.34
+full,resistance,0.49
+full,temperature,1.0
+full,voltage_energy,0.88
+reduced,capacity,0.47
+reduced,charging_time,0.65
+reduced,discharge_curve,1.0
+reduced,efficiency,0.39
+reduced,resistance,0.48
+reduced,temperature,1.0
+reduced,voltage_energy,0.92

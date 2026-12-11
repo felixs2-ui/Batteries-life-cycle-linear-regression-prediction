@@ -1,0 +1,27 @@
+location,shape,dtype,field_exists,meaning_verified,notes
+batch/Vdlin,"(45, 1)",object,True,True,MATLAB object references
+batch/barcode,"(45, 1)",object,True,False,MATLAB object references
+batch/channel_id,"(45, 1)",object,True,False,MATLAB object references
+batch/cycle_life,"(45, 1)",object,True,False,Outcome values not opened
+batch/cycles,"(45, 1)",object,True,True,MATLAB object references
+batch/policy,"(45, 1)",object,True,False,MATLAB object references
+batch/policy_readable,"(45, 1)",object,True,True,MATLAB object references
+batch/summary,"(45, 1)",object,True,True,MATLAB object references
+batch/Vdlin first value,"(1000,)",float64,True,True,Descending voltage grid 3.500–2.000 V; differs from local 2.8–3.5 V grid
+summary/IR,per-cell variable length,float64,True,False,No charge/discharge energy summary fields
+summary/QCharge,per-cell variable length,float64,True,True,No charge/discharge energy summary fields
+summary/QDischarge,per-cell variable length,float64,True,True,No charge/discharge energy summary fields
+summary/Tavg,per-cell variable length,float64,True,False,No charge/discharge energy summary fields
+summary/Tmax,per-cell variable length,float64,True,False,No charge/discharge energy summary fields
+summary/Tmin,per-cell variable length,float64,True,False,No charge/discharge energy summary fields
+summary/chargetime,per-cell variable length,float64,True,False,No charge/discharge energy summary fields
+summary/cycle,per-cell variable length,float64,True,True,No charge/discharge energy summary fields
+cycles/I,per-cell per-cycle references,object,True,True,Time unit and phase segmentation require separate verification
+cycles/Qc,per-cell per-cycle references,object,True,True,Time unit and phase segmentation require separate verification
+cycles/Qd,per-cell per-cycle references,object,True,True,Time unit and phase segmentation require separate verification
+cycles/Qdlin,per-cell per-cycle references,object,True,True,Time unit and phase segmentation require separate verification
+cycles/T,per-cell per-cycle references,object,True,False,Time unit and phase segmentation require separate verification
+cycles/Tdlin,per-cell per-cycle references,object,True,False,Time unit and phase segmentation require separate verification
+cycles/V,per-cell per-cycle references,object,True,True,Time unit and phase segmentation require separate verification
+cycles/discharge_dQdV,per-cell per-cycle references,object,True,False,Time unit and phase segmentation require separate verification
+cycles/t,per-cell per-cycle references,object,True,True,Time unit and phase segmentation require separate verification

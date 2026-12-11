@@ -1,0 +1,5 @@
+system,index,meaning,evidence,relation_to_frozen
+original Severson raw Arbin,raw Cycle_Index,0 is first discharge cycle per authors' cell_analysis.m,cell_analysis.m lines 44–45,not directly accessible locally
+original local processed CSV,"cycle_index 0,1,...","processed cycle labels, includes anomalous cycle 0 in example",project1 summary_csv and curve_csv,frozen labels 10 and 100 are these labels
+Attia MAT summary,"summary.cycle 1,2,...",ordinal k after code removes first and last raw cycle IDs,cell_analysis.m cycle_indices2=unique(Cycle_Index)(2:end-1); summary.cycle=(1:k),exact physical-cycle mapping to original local labels unresolved
+Attia MAT per-cycle traces,cycles[k-1] in Python,k-th retained raw cycle; source discards first raw cycle and incomplete final cycle,cell_analysis.m loop,candidate only until original local pipeline alignment verified

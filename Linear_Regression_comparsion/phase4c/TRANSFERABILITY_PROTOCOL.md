@@ -1,0 +1,50 @@
+# Frozen-model transfer across fast-charging protocols
+
+**Status:** Phase 4C.0 protocol, initially written after the Phase 4B source audit and before any external lifetime label, frozen-model prediction, or model error was extracted. The Phase 3 [direct-validation protocol](../phase3/EXTERNAL_VALIDATION_PROTOCOL.md) remains unchanged. The portal displayed capacity-versus-cycle plots during the prior barcode collection. During the subsequent row-31 alignment check, two terminal capacity entries (both 0.0 Ah) were inadvertently displayed; they were not used to choose features or rules. No lifetime labels or model errors were extracted. The analysis is therefore not completely outcome blind, and this exposure is recorded in the manifest.
+
+## Question and populations
+
+Does the frozen mean-energy-efficiency predictor add predictive value beyond frozen discharge-capacity log variance when transferred from the original Severson training cells to physically independent Attia Batch 9 cells under different fast-charging policies?
+
+The fitting population is exactly the 40 `Train` A123 APR18650M1A LFP/graphite cells in `../phase3/frozen_training_manifest.csv`. The target is the individually verified, full-life Attia Batch 9 A123 APR18650M1A cells with a valid early window. The [MATR project](https://data.matr.io/1/projects/5d80e633f405260001c0b60a) reports the same cell model, nominal 1.1 Ah, 30 °C chamber, and 4C discharge. The original [Severson protocol](../phase3/EXTERNAL_VALIDATION_PROTOCOL.md) describes 72 one- or two-step fast-charge policies; Attia uses six-step, fixed 10-minute policies, with nine policies in Batch 9. Cell lot, calendar age, measurement calibration, rest periods, actual cell temperature, and instrument/export details may differ too. The comparison tests **predictive transfer under that bundle of differences**, not the isolated causal effect of charging policy.
+
+A lower error for Model B would support incremental *predictive* value on this cohort despite the shift. A larger error would show lack of transfer under these conditions. Neither result identifies an electrochemical mechanism. Absolute accuracy is reported separately: Model B may beat Model A while both have poor calibration or large cycle-scale errors.
+
+## Locked models and features
+
+No external refitting, intercept update, external standardization, feature selection, or alpha search is allowed. Load the exact coefficients from `../phase3/frozen_external_model_coefficients.csv`:
+
+* **A, primary baseline:** `log10(L) = 1.5100293773654496 − 0.37543935196552936 × log_variance`.
+* **B, primary extension:** `log10(L) = −5.235155642495853 − 0.28304783412782414 × log_variance + 8.091617266735117 × energy_efficiency_mean`.
+* **Secondary sensitivity:** the archived median-energy-efficiency OLS only, with coefficients in the same file. It cannot change the primary conclusion.
+* **Exploratory only if all seven measurements are compatible:** the already locked Phase 4A seven-feature Lasso, using its archived imputation medians and training-only scaler. It is never a replacement primary comparison. No Ridge/Lasso full-pool re-optimization is authorized.
+
+The baseline is `log10(var_population(Qd,100(V)−Qd,10(V)))` using discharge capacity in Ah on 1,000 points spanning **2.8–3.5 V**. The energy feature is the arithmetic mean of all 91 per-cycle ratios `Edis/Echg` for cycles 10–100, with both energies in Wh. The median sensitivity uses the median of those same 91 ratios. Exact cycle-label equivalence, curve coverage without extrapolation, and energy measurement equivalence are admission gates. No external missing cycles are imputed.
+
+For the outcome-free energy reconstruction audit, convert stored C-rate to amperes by multiplying by 1.1 and stored minutes to hours by dividing by 60, as documented in the authors' `cell_analysis.m`. Integrate trapezoids only between consecutive finite samples with positive time difference and the same current sign. Do not bridge a timestamp reset, current-sign change, or a gap above **one minute**. Ordinary sampling observed before this rule was about five seconds; the discontinuities were multi-day gaps. Record every skipped interval and compare integrated charge/discharge Ah with the corresponding early-cycle summary Ah. This gap rule was set after inspecting early traces but before any model prediction or lifetime label; it is a measurement reconstruction decision, not a pre-data model rule. It may still omit unobserved energy and therefore does not by itself establish equivalence to the original Wh summaries.
+
+## Eligible cohort and QC lock
+
+Before any outcome access, admit a MATLAB row only if it has a documented one-to-one physical ID crosswalk to the official portal and no overlap with the 121 originals; the exact frozen cycles 10 and 100 and complete 10–100 window; finite discharge curves with full voltage support; positive valid charge/discharge capacity and energy; and documented phase/unit equivalence. Ambiguous rows and missing required predictors are unscorable, with reasons recorded. Resolve the portal's 46 records versus 45 MATLAB rows, the failed/replacement channels, and MAT row 31's summary-length mismatch *before* making predictions. Do not drop a valid cell because its predictor is unusual or outside the training range.
+
+Flag but retain valid measurements under the original rules: nonzero pause code if available, nonpositive or missing capacity/energy, energy or discharge capacity above 1.2 times the cell's early-window median, energy-efficiency ratio outside `(0, 1.05]`, and coulombic-efficiency ratio outside `(0, 1.2]`. A missing pause field is recorded as unavailable, not coded as zero. A true missing or nonpositive required input makes that cell unscorable for models requiring it. Any flagged-cycle sensitivity is secondary and never changes the primary cohort or primary mean.
+
+## Lifetime endpoint, outcome isolation and later unlock
+
+Phase 4C.0–4C.1 must not read `batch/cycle_life`, any external full-life capacity sequence, or any external label. Feature scripts enforce an upper cycle label of 100 and never compute model predictions. The endpoint algorithm is specified here for a later, separately authorized outcome step: using a validated per-cell discharge-capacity summary aligned to the final cycle convention, find the **first observed** cycle with `Qdis < 0.88 Ah`. Use that cycle number as `L`; a value exactly 0.88 Ah is not a crossing. Verify cycle numbering against the original local convention before using it. A cell without a documented observed crossing is right-censored or otherwise unresolved and is not treated as an observed lifetime in the primary RMSE. Do not use the MATLAB `cycle_life` field without checking it against this rule; the authors' `cell_analysis.m` uses a subsequent-decline confirmation and a near-threshold special case that can differ. Interrupted tests require documented cycle continuity. Report censoring and endpoint disagreements separately. No post-outcome endpoint adjustment is allowed.
+
+Only after user review of the Phase 4C.1 readiness report may a separate outcome-processing program be run. Keep its output separate from feature tables; join once using the locked eligible physical IDs.
+
+## Evaluation, uncertainty and dependence
+
+For each frozen model, calculate `predicted_cycles = 10 ** predicted_log10_cycles` with **no** bias correction. The primary paired comparison uses exactly the same eligible batteries for A and B. The primary decision rule, carried from Phase 3, is lower **cycle-scale RMSE** for B than A. Also report the signed difference `RMSE_B − RMSE_A`, its paired 95% interval, both absolute RMSE values, log-scale RMSE, MAE on both scales, R² on both scales, MAPE, mean prediction bias (`predicted − observed`), and per-cell errors. A negative point difference alone is descriptive; interval width and absolute error determine how strong the evidence is. Do not declare a subgroup or log-scale-only win to be primary success.
+
+Battery-level paired bootstrap: 10,000 resamples of eligible physical cells with replacement, keeping A/B predictions and observed lifetime paired; use NumPy `default_rng(20261207)`, percentile 2.5/97.5 intervals for `RMSE_B−RMSE_A`, `MAE_B−MAE_A`, and relative RMSE reduction `(RMSE_A−RMSE_B)/RMSE_A` when denominator is positive. This describes sampling variability for this finite model/cohort, not uncertainty in the original fitted coefficients or universal transportability.
+
+The [Batch 9 notes](https://data.matr.io/1/projects/5d80e633f405260001c0b60a/batches/5dcef1fe110002c7215b2c94) report nine policies with multiple cells each. Report counts and error by policy when policy IDs and sample sizes are verified. **Leave-one-policy-out evaluation sensitivity** means recalculate aggregate paired metrics after omitting each policy in turn, without any retraining or retuning. A cluster bootstrap sensitivity resamples the nine policy groups with replacement, keeping all cells within each sampled group and their A/B pairing; use the same seed with a separate RNG stream. Nine groups provide limited information for cluster-level inference, so cluster intervals are descriptive and should not be presented as precise significance tests. Report whether conclusions change by policy and whether one policy dominates the pooled comparison.
+
+Before outcome access, compare original Train 40 and compatible external predictors using means, medians, SDs, training-standardized mean differences, training-range violations, missingness, and policy-level distributions. Use original training scaling parameters only for the exploratory frozen Lasso. Do not compute predictor–lifetime correlations in Phase 4C.1.
+
+## Lock record
+
+`analysis_manifest.json` records the SHA-256 of this protocol, source file and model artifacts, the analysis code version, seed, rules and eligible IDs. If any mandatory equivalence gate fails, mark Phase 4C.2 blocked and seek a reviewed amendment or another cohort; never silently change a frozen definition.

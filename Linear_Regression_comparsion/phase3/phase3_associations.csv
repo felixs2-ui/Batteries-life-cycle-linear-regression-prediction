@@ -1,0 +1,4 @@
+comparison,pearson_r,spearman_rho,n
+marginal_energy_life,0.8361680419974553,0.7666760517838249,40
+partial_energy_life,0.2947981761552434,0.2923076923076924,40
+oof_baseline_residual_vs_energy_residual,0.2793388586103809,0.2889305816135085,40

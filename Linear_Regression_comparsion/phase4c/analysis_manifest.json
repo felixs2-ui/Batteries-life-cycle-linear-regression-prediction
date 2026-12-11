@@ -1,0 +1,54 @@
+{
+  "phase": "4C.0\u20134C.1",
+  "decision": "Phase 4C.2 blocked",
+  "raw_file": {
+    "path": "phase4b\\external_data\\2019-01-24_batchdata_updated_struct_errorcorrect.mat",
+    "sha256": "9604dfd58926a99d8aece76e1c407defb7359190edcc21e4d4dd217a726882af"
+  },
+  "protocol": {
+    "path": "TRANSFERABILITY_PROTOCOL.md",
+    "sha256": "c77175e60e3a592e30994ba31cace535963b1a854a75ccb39a4c0d384112660f"
+  },
+  "frozen_artifacts": [
+    {
+      "path": "phase3\\frozen_external_model_coefficients.csv",
+      "sha256": "453963a32bfcbc24d8e1dd44a1d941a92a74ebbafbb7e14d1587d70003313a4f"
+    },
+    {
+      "path": "phase3\\frozen_training_manifest.csv",
+      "sha256": "bc269aaec6e8e21a688f8d3b6ebdc5b5d5e0407769a940254e87f63ba22e9487"
+    },
+    {
+      "path": "phase4a\\exploratory_seven_feature_coefficients.csv",
+      "sha256": "92e8c5425ea040ca55c64f46fe2d2c034d435f763ddc23db4778225e5fcac62e"
+    },
+    {
+      "path": "phase4a\\exploratory_seven_feature_preprocessing.csv",
+      "sha256": "b73c9d32636b642b227274ffda6e105d71fa7006350a912c34808d56e516c6a8"
+    }
+  ],
+  "analysis_code": [
+    {
+      "path": "extract_identity_metadata.m",
+      "sha256": "c76cb66273a13eed8f0fb1ee32e323931bc437ed5c45f291158ba1aebce782c5"
+    },
+    {
+      "path": "reconstruct_features.py",
+      "sha256": "d0721170ae9affdc8a2cb9af25c9771840aaf52b5833b8c678a92a7b6d5b91da"
+    },
+    {
+      "path": "finalize_audit.py",
+      "sha256": "2fcab216bbb95e6e2a9e049967196660219fe0522274a13a84fd95cf49b6c979"
+    },
+    {
+      "path": "make_notebooks.py",
+      "sha256": "8720b87f853c4a281eb41c6611a5c6e64d10986b176530bd72c8f8c96e84fa70"
+    }
+  ],
+  "eligible_primary_cell_ids": [],
+  "candidate_mat_rows": 45,
+  "random_seed_reserved_for_future_outcome_analysis": 20261207,
+  "evaluation_metric_reserved": "paired cycle-scale RMSE_B minus RMSE_A",
+  "exclusion_rules": "identity/cycle/voltage/energy equivalence gates in TRANSFERABILITY_PROTOCOL.md; no exclusion based on prediction error",
+  "outcome_exposure": "Prior portal capacity plots and two row-31 terminal capacity entries (each 0.0 Ah) incidentally viewed; no lifetime labels or errors extracted"
+}

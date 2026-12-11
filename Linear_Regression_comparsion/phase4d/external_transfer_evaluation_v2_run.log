@@ -1,0 +1,102 @@
+Verified 6 upstream hashes before read-only MAT access.
+Audited 45 cells: {'observed': 45}
+mat_row                                                                                 31
+barcode                                                                     EL150800769574
+channel                                                                                 39
+policy                                                                           8-6-4.8-3
+feature_eligible                                                                      True
+portal_event                                    no special event stated in Batch 9 summary
+n_cycle_labels                                                                         833
+n_summary_qdischarge                                                                   834
+n_qd_traces                                                                            833
+raw_zero_summary_indices                                                               833
+raw_invalid_count                                                                        1
+endpoint_status                                                                   observed
+endpoint_reason                                       first strict crossing after baseline
+first_baseline_cycle                                                                     1
+first_crossing_cycle                                                                   560
+crossing_capacity_ah                                                              0.878129
+preceding_valid_cycle                                                                  559
+preceding_valid_capacity_ah                                                       0.880336
+last_valid_cycle                                                                       833
+censor_cycle                                                                           NaN
+recovery_cycles                                                                           
+missing_cycle_labels                                                                      
+zero_capacity_labels                                                                      
+invalid_capacity_labels                                                                   
+first_cycle_zero                                                                     False
+terminal_labeled_zero                                                                False
+author_cycle_life                                                                    560.0
+endpoint_minus_author                                                                  0.0
+alignment                        unique exact trace-max match with unlabeled terminal zero
+trace_max_comparisons                                                                  833
+trace_max_max_abs_difference_ah                                                        0.0
+one_entry_offset_mismatches                                                          831.0
+one_extra_alignment_candidates                                                         833
+unmatched_summary_index                                                              833.0
+unmatched_summary_capacity_ah                                                          0.0
+evaluation_eligible                                                                   True
+
+Overall metrics
+ n                          metric   model_A    model_B  comparison
+45                      cycle_rmse 94.282682  98.373058    4.090377
+45                       cycle_mae 69.441442  68.445455   -0.995986
+45                        cycle_r2  0.663324   0.633478   -0.029846
+45                      cycle_bias -8.162790 -24.411799  -16.249009
+45                        log_rmse  0.051961   0.052154    0.000193
+45                         log_mae  0.039649   0.038558   -0.001092
+45                          log_r2  0.723313   0.721251   -0.002062
+45                        log_bias  0.001261  -0.008563   -0.009824
+45                        mape_pct  9.115847   8.622729   -0.493118
+45 relative_cycle_rmse_improvement       NaN        NaN   -0.043384
+
+Bootstrap intervals
+                      method                          metric   estimate   ci95_low  ci95_high  draws  finite_draws     seed
+paired_battery_within_policy                      cycle_rmse   4.090377  -8.285877  14.673211  10000         10000 20261207
+paired_battery_within_policy                       cycle_mae  -0.995986  -9.089082   6.769634  10000         10000 20261207
+paired_battery_within_policy                        cycle_r2  -0.029846  -0.110176   0.059608  10000         10000 20261207
+paired_battery_within_policy                      cycle_bias -16.249009 -24.549992  -7.715030  10000         10000 20261207
+paired_battery_within_policy                        log_rmse   0.000193  -0.006630   0.006344  10000         10000 20261207
+paired_battery_within_policy                         log_mae  -0.001092  -0.006000   0.003568  10000         10000 20261207
+paired_battery_within_policy                          log_r2  -0.002062  -0.070793   0.069973  10000         10000 20261207
+paired_battery_within_policy                        log_bias  -0.009824  -0.014929  -0.004644  10000         10000 20261207
+paired_battery_within_policy                        mape_pct  -0.493118  -1.593447   0.557082  10000         10000 20261207
+paired_battery_within_policy relative_cycle_rmse_improvement  -0.043384  -0.153760   0.095476  10000         10000 20261207
+       paired_policy_cluster                      cycle_rmse   4.090377 -12.572798  19.467700  10000         10000 20261207
+       paired_policy_cluster                       cycle_mae  -0.995986 -13.333480  13.084130  10000         10000 20261207
+       paired_policy_cluster                        cycle_r2  -0.029846  -0.231872   0.097118  10000         10000 20261207
+       paired_policy_cluster                      cycle_bias -16.249009 -29.884340  -3.998661  10000         10000 20261207
+       paired_policy_cluster                        log_rmse   0.000193  -0.008412   0.009199  10000         10000 20261207
+       paired_policy_cluster                         log_mae  -0.001092  -0.008390   0.006972  10000         10000 20261207
+       paired_policy_cluster                          log_r2  -0.002062  -0.198988   0.101806  10000         10000 20261207
+       paired_policy_cluster                        log_bias  -0.009824  -0.016945  -0.002999  10000         10000 20261207
+       paired_policy_cluster                        mape_pct  -0.493118  -2.080532   1.242708  10000         10000 20261207
+       paired_policy_cluster relative_cycle_rmse_improvement  -0.043384  -0.196214   0.144139  10000         10000 20261207
+
+Policy cycle RMSE
+    metric    model_A    model_B  comparison            policy  n
+cycle_rmse  87.405277  63.619211  -23.786066   3.6-6-5.6-4.755  5
+cycle_rmse  99.834406  98.354006   -1.480400 4.4-5.6-5.2-4.252  5
+cycle_rmse 115.182069 146.432705   31.250636  4.8-5.2-5.2-4.16  5
+cycle_rmse 107.061207 102.465075   -4.596132  5.2-5.2-4.8-4.16  5
+cycle_rmse 110.933527 153.525812   42.592285   6-5.6-4.4-3.834  5
+cycle_rmse 114.421413  97.445201  -16.976212   7-4.8-4.8-3.652  5
+cycle_rmse  49.491956  40.547769   -8.944187    8-4.4-4.4-3.94  5
+cycle_rmse  71.588970  59.243293  -12.345677         8-6-4.8-3  5
+cycle_rmse  68.516226  56.684678  -11.831548      8-7-5.2-2.68  5
+
+LOPO cycle RMSE
+    metric   model_A    model_B  comparison    omitted_policy  n
+cycle_rmse 95.107396 101.887146    6.779749   3.6-6-5.6-4.755 40
+cycle_rmse 93.565557  98.375440    4.809882 4.4-5.6-5.2-4.252 40
+cycle_rmse 91.334624  90.590280   -0.744344  4.8-5.2-5.2-4.16 40
+cycle_rmse 92.561409  97.849525    5.288116  5.2-5.2-4.8-4.16 40
+cycle_rmse 91.989653  89.110292   -2.879361   6-5.6-4.4-3.834 40
+cycle_rmse 91.454058  98.488426    7.034368   7-4.8-4.8-3.652 40
+cycle_rmse 98.459105 103.350862    4.891757    8-4.4-4.4-3.94 40
+cycle_rmse 96.745824 102.216412    5.470588         8-6-4.8-3 40
+cycle_rmse 97.023543 102.397616    5.374073      8-7-5.2-2.68 40
+
+Executed 5 notebook code cells successfully.
+Rechecked all 6 upstream SHA-256 digests.
+Elapsed seconds: 7.01

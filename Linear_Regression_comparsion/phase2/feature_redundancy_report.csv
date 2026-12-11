@@ -1,0 +1,99 @@
+feature_a,feature_b,train_pearson_r,relationship,a_retained,b_retained
+delta_q_abs_integral,delta_q_mean_abs,0.9999998825933042,empirical correlation; physical equivalence not established,True,True
+delta_q_log_variance_recomputed,log_variance,0.9999997682174225,same physical definition; numerical near-duplicate,False,True
+delta_q_mean,delta_q_mean_abs,-0.999996534263013,empirical correlation; physical equivalence not established,True,True
+delta_q_abs_integral,delta_q_mean,-0.9999961745405704,empirical correlation; physical equivalence not established,True,True
+coulombic_efficiency_mean,irreversible_capacity_sum,-0.999964097674482,empirical correlation; physical equivalence not established,True,True
+discharge_capacity_delta,discharge_retention,0.9999583630620643,empirical correlation; physical equivalence not established,False,False
+delta_q_mean_abs,delta_q_rms,0.9998441231851257,empirical correlation; physical equivalence not established,True,True
+delta_q_mean,delta_q_rms,-0.9998426916068873,empirical correlation; physical equivalence not established,True,True
+delta_q_abs_integral,delta_q_rms,0.9998391310801583,empirical correlation; physical equivalence not established,True,True
+charge_capacity_slope,discharge_capacity_slope,0.9998207083154854,empirical correlation; physical equivalence not established,True,True
+delta_q_rms,delta_q_std,0.9997775315917046,empirical correlation; physical equivalence not established,True,False
+charge_capacity_mean,discharge_capacity_mean,0.9995278856202346,empirical correlation; physical equivalence not established,True,True
+delta_q_iqr,delta_q_std,0.999448267072517,empirical correlation; physical equivalence not established,True,False
+delta_q_low_voltage_mean,delta_q_std,-0.999398718365671,empirical correlation; physical equivalence not established,True,False
+charge_capacity_10,discharge_capacity_10,0.9992597708782254,empirical correlation; physical equivalence not established,True,True
+delta_q_mean_abs,delta_q_std,0.9992533725488353,empirical correlation; physical equivalence not established,True,False
+delta_q_mean,delta_q_std,-0.9992461761228509,empirical correlation; physical equivalence not established,True,False
+delta_q_abs_integral,delta_q_std,0.9992428882720653,empirical correlation; physical equivalence not established,True,False
+delta_q_iqr,delta_q_rms,0.99923899670376,empirical correlation; physical equivalence not established,True,True
+charge_capacity_50,discharge_capacity_50,0.9990636794854789,empirical correlation; physical equivalence not established,False,False
+charge_capacity_100,discharge_capacity_100,0.9990627163958834,empirical correlation; physical equivalence not established,True,True
+delta_q_iqr,delta_q_low_voltage_mean,-0.9990530547847422,empirical correlation; physical equivalence not established,True,True
+delta_q_low_voltage_mean,delta_q_rms,-0.9990264956048198,empirical correlation; physical equivalence not established,True,True
+charge_capacity_delta,discharge_retention,0.9989754444843748,empirical correlation; physical equivalence not established,False,False
+charge_capacity_delta,discharge_capacity_delta,0.9989217190707602,empirical correlation; physical equivalence not established,False,False
+charge_duration_slope,charge_duration_std,-0.9987872503278851,empirical correlation; physical equivalence not established,True,True
+delta_q_iqr,delta_q_mean_abs,0.9987295232333099,empirical correlation; physical equivalence not established,True,True
+delta_q_abs_integral,delta_q_iqr,0.9987234122469437,empirical correlation; physical equivalence not established,True,True
+delta_q_iqr,delta_q_mean,-0.9987227074317604,empirical correlation; physical equivalence not established,True,True
+delta_q_low_voltage_mean,delta_q_mean,0.9983707974764577,empirical correlation; physical equivalence not established,True,True
+delta_q_low_voltage_mean,delta_q_mean_abs,-0.9983640527379164,empirical correlation; physical equivalence not established,True,True
+delta_q_abs_integral,delta_q_low_voltage_mean,-0.9983501396409284,empirical correlation; physical equivalence not established,True,True
+discharge_capacity_50,discharge_capacity_mean,0.998268248250771,empirical correlation; physical equivalence not established,False,True
+discharge_energy_slope,discharge_energy_std,-0.9979655911579182,empirical correlation; physical equivalence not established,True,True
+charge_capacity_std,discharge_capacity_std,0.9976465573783936,empirical correlation; physical equivalence not established,True,True
+charge_capacity_mean,discharge_capacity_50,0.9976103054677935,empirical correlation; physical equivalence not established,True,False
+time_temperature_integrated_slope,time_temperature_integrated_std,-0.9975394876091745,empirical correlation; physical equivalence not established,True,True
+discharge_capacity_slope,discharge_retention,0.9972677633216983,empirical correlation; physical equivalence not established,True,False
+charge_capacity_slope,discharge_retention,0.9972326481291759,empirical correlation; physical equivalence not established,True,False
+discharge_capacity_delta,discharge_capacity_slope,0.9971891045403816,empirical correlation; physical equivalence not established,False,True
+charge_capacity_slope,discharge_capacity_delta,0.9971310377276862,empirical correlation; physical equivalence not established,True,False
+delta_q_min,delta_q_std,-0.9971207421150757,empirical correlation; physical equivalence not established,True,False
+charge_capacity_50,charge_capacity_mean,0.9968874807040596,empirical correlation; physical equivalence not established,False,True
+charge_energy_50,charge_energy_mean,0.9968871533106494,empirical correlation; physical equivalence not established,False,True
+delta_q_min,delta_q_rms,-0.9968507508969268,empirical correlation; physical equivalence not established,True,True
+discharge_energy_delta,discharge_energy_slope,0.9968323493184761,empirical correlation; physical equivalence not established,False,True
+discharge_energy_50,discharge_energy_mean,0.9967399107922462,empirical correlation; physical equivalence not established,False,True
+charge_capacity_50,discharge_capacity_mean,0.9964976903794784,empirical correlation; physical equivalence not established,False,True
+charge_capacity_delta,charge_capacity_slope,0.9964911339463141,empirical correlation; physical equivalence not established,False,True
+delta_q_mean,delta_q_min,0.9962754263058295,empirical correlation; physical equivalence not established,True,True
+delta_q_mean_abs,delta_q_min,-0.9962664561763979,empirical correlation; physical equivalence not established,True,True
+discharge_energy_delta,discharge_energy_std,-0.9962643665701538,empirical correlation; physical equivalence not established,False,True
+delta_q_abs_integral,delta_q_min,-0.9962433113611823,empirical correlation; physical equivalence not established,True,True
+charge_capacity_delta,discharge_capacity_slope,0.9961211218137135,empirical correlation; physical equivalence not established,False,True
+delta_q_iqr,delta_q_min,-0.9957232242605916,empirical correlation; physical equivalence not established,True,True
+charge_energy_delta,charge_energy_slope,0.9951726333025824,empirical correlation; physical equivalence not established,False,True
+delta_q_low_voltage_mean,delta_q_min,0.9949140641449252,empirical correlation; physical equivalence not established,True,True
+dc_internal_resistance_50,dc_internal_resistance_mean,0.9939704098709548,empirical correlation; physical equivalence not established,False,True
+temperature_average_50,temperature_average_mean,0.9935751275602744,empirical correlation; physical equivalence not established,False,True
+charge_capacity_slope,charge_energy_slope,0.9933269896028717,empirical correlation; physical equivalence not established,True,True
+charge_energy_slope,discharge_capacity_slope,0.9930560437090863,empirical correlation; physical equivalence not established,True,True
+charge_capacity_delta,charge_energy_delta,0.9927236898472406,empirical correlation; physical equivalence not established,False,False
+dc_internal_resistance_100,dc_internal_resistance_mean,0.9911247540046959,empirical correlation; physical equivalence not established,True,True
+charge_capacity_delta,charge_energy_slope,0.9907463179955309,empirical correlation; physical equivalence not established,False,True
+charge_energy_slope,discharge_retention,0.9898632271324964,empirical correlation; physical equivalence not established,True,False
+charge_energy_slope,discharge_capacity_delta,0.9895576742503583,empirical correlation; physical equivalence not established,True,False
+charge_energy_delta,discharge_retention,0.9894543907050215,empirical correlation; physical equivalence not established,False,False
+delta_q_high_voltage_mean,delta_q_median,0.9893430335580503,empirical correlation; physical equivalence not established,True,True
+charge_energy_delta,discharge_capacity_delta,0.9892214477070219,empirical correlation; physical equivalence not established,False,False
+temperature_maximum_100,temperature_maximum_mean,0.9889668895714009,empirical correlation; physical equivalence not established,True,True
+temperature_maximum_50,temperature_maximum_mean,0.9879777851411293,empirical correlation; physical equivalence not established,False,True
+charge_capacity_slope,charge_energy_delta,0.9879703763637975,empirical correlation; physical equivalence not established,True,False
+temperature_average_100,temperature_average_mean,0.9875062873839296,empirical correlation; physical equivalence not established,True,True
+charge_energy_delta,discharge_capacity_slope,0.9873996249241295,empirical correlation; physical equivalence not established,False,True
+delta_q_abs_integral,delta_q_median,-0.9869232325508541,empirical correlation; physical equivalence not established,True,True
+delta_q_mean_abs,delta_q_median,-0.98688041402277,empirical correlation; physical equivalence not established,True,True
+delta_q_mean,delta_q_median,0.9868760428164189,empirical correlation; physical equivalence not established,True,True
+temperature_average_100,temperature_average_50,0.985770526569926,empirical correlation; physical equivalence not established,True,False
+delta_q_median,delta_q_rms,-0.9845367292401498,empirical correlation; physical equivalence not established,True,True
+charge_capacity_std,charge_energy_std,0.9828502499996064,empirical correlation; physical equivalence not established,True,True
+charge_capacity_std,discharge_capacity_slope,-0.981721372622763,empirical correlation; physical equivalence not established,True,True
+delta_q_median,delta_q_std,-0.9813525780961394,empirical correlation; physical equivalence not established,True,False
+discharge_capacity_slope,discharge_capacity_std,-0.9810591746138541,empirical correlation; physical equivalence not established,True,True
+charge_capacity_slope,charge_capacity_std,-0.9807718238891558,empirical correlation; physical equivalence not established,True,True
+discharge_capacity_10,discharge_energy_10,0.980629688266154,empirical correlation; physical equivalence not established,True,True
+dc_internal_resistance_100,dc_internal_resistance_50,0.9803879470343104,empirical correlation; physical equivalence not established,True,False
+delta_q_log_variance_recomputed,delta_q_std,0.9136260825237411,exact deterministic transform: log variance = 2 log10(SD),False,False
+charge_capacity_delta,charge_capacity_100 minus charge_capacity_10,,exact deterministic difference of two retained endpoints,False,True
+charge_duration_delta,charge_duration_100 minus charge_duration_10,,exact deterministic difference of two retained endpoints,False,True
+charge_energy_delta,charge_energy_100 minus charge_energy_10,,exact deterministic difference of two retained endpoints,False,True
+dc_internal_resistance_delta,dc_internal_resistance_100 minus dc_internal_resistance_10,,exact deterministic difference of two retained endpoints,False,True
+discharge_capacity_delta,discharge_capacity_100 minus discharge_capacity_10,,exact deterministic difference of two retained endpoints,False,True
+discharge_energy_delta,discharge_energy_100 minus discharge_energy_10,,exact deterministic difference of two retained endpoints,False,True
+temperature_average_delta,temperature_average_100 minus temperature_average_10,,exact deterministic difference of two retained endpoints,False,True
+temperature_maximum_delta,temperature_maximum_100 minus temperature_maximum_10,,exact deterministic difference of two retained endpoints,False,True
+temperature_minimum_delta,temperature_minimum_100 minus temperature_minimum_10,,exact deterministic difference of two retained endpoints,False,True
+time_temperature_integrated_delta,time_temperature_integrated_100 minus time_temperature_integrated_10,,exact deterministic difference of two retained endpoints,False,True
+discharge_retention,discharge_capacity_100 / discharge_capacity_10,,exact deterministic ratio of two retained endpoints,False,True

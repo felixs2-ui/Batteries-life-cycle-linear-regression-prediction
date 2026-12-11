@@ -1,0 +1,5 @@
+diagnostic,term,other_term,value,p_value,n
+Pearson,log_variance,mean_energy_efficiency,-0.64272440855231205,3.3663162245487988e-06,43
+Spearman,log_variance,mean_energy_efficiency,-0.51661129568106312,0.0003902253802407664,43
+VIF,log_variance,,1.7038522926265556,,43
+VIF,mean_energy_efficiency,,1.7038522926265554,,43

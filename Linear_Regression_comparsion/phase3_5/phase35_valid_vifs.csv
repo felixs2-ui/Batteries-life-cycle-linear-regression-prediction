@@ -1,0 +1,10 @@
+pool,feature,vif
+two_predictor,log_variance,3.812080261592426
+two_predictor,energy_efficiency_mean,3.812080261592426
+small_physical_7,log_variance,7.3055577425624625
+small_physical_7,energy_efficiency_mean,591.8566250668808
+small_physical_7,voltage_efficiency_mean,619.5535906306519
+small_physical_7,discharge_capacity_10,1.2082240471879604
+small_physical_7,dc_internal_resistance_100,1.3898163784464053
+small_physical_7,temperature_average_mean,1.2922958625922079
+small_physical_7,charge_duration_mean,1.9666814409032356

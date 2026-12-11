@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "phase": "4D.3",
+  "external_lifetime_access": true,
+  "external_refitting": false,
+  "upstream_sha256_by_file": {
+    "HARMONIZED_TRANSFER_PROTOCOL_V2.md": "47b2442803eeb53b6ae42d848f61b5c2202119a443f6df03dad4c0e57e3af337",
+    "pre_outcome_feature_lock_v2.json": "7bc573ad58569b188cbd2e5f03470fd1d0b8b207e5be03969aa0d68ed6240bdd",
+    "harmonized_external_v2_early_features.csv": "4290864344bc521079e4ca5e6a42bdbc5f4ff70971cb68c8e902e4dd8027bd3f",
+    "harmonized_v2_frozen_training_manifest.csv": "6668a0447c49897027e058578468c32aceae9f393a50f71edf6f32ce41cb131c",
+    "harmonized_v2_frozen_model_coefficients.csv": "a6990a026eddde2d260a4d493c799dd4422768cad1bed88619bbb9fc38ea924d",
+    "analysis_manifest_v2.json": "bbd9601eb9fdddf282a68ce0844a1fe2b916052113c856be77a0d90df04b07ec"
+  },
+  "attia_mat_sha256": "9604dfd58926a99d8aece76e1c407defb7359190edcc21e4d4dd217a726882af",
+  "portal_crosswalk_sha256": "79d1768c56ca2524c9e8c7e59cac0a4f669af544b4cdf4a0b84b42300ffc94ab",
+  "bootstrap_seed": 20261207,
+  "bootstrap_draws": 10000,
+  "sha256_by_file": {
+    "external_transfer_evaluation_v2.py": "e86a037b6d7d80b702ca96256168eec8ed8993700926a691f29891c7ea68a42d",
+    "harmonized_v2_external_endpoint_audit.csv": "513e2e517011df7dd1d76d5d7ff86f21c50407a4e204834c10de38e88cad131e",
+    "harmonized_v2_external_predictions.csv": "b74c3b769993765dd0c482b395993e2727e369239f7934e8dc74b38733121f3a",
+    "harmonized_v2_external_metrics_summary.csv": "e9df33057d28f33623753d660c163608d66777b5f19ffeb9d4afcf75dbf0fc92",
+    "harmonized_v2_external_paired_bootstrap.csv": "125498ebffc01dfe028dbd6c7b0428e4d704504f1f47a67738942983e4b3fecd",
+    "harmonized_v2_external_policy_metrics.csv": "332a95066d7debcff69e0e4a44c15b328c856ca4d5492d0178910e2f09aa7d0a",
+    "harmonized_v2_external_lopo_sensitivity.csv": "9a1ff378baf035aaec8afe3ba5727eb3ea69856dfbf738c463c70be0df8511f8",
+    "figures/phase4d_v2_external_predictions.png": "e742e0691dfd0531af94482d1e508bf2e04f700bedd4b876cb9280662be17e71",
+    "figures/phase4d_v2_external_policy_rmse.png": "cecac3e482590c76b95449147ba73b02bb3f9df0e78f247b6d17dae1c4c8bd25",
+    "figures/phase4d_v2_external_error_distribution.png": "f60e6559d2b5764163ad9132109415d9f8a2d4dd555c4802b855a86825e4e201",
+    "22_harmonized_v2_external_transfer_evaluation.ipynb": "444cd6a0e241a8e21f73d6bb54a2c605e99ee1c74763f563a0296a43f37ca5b4",
+    "RESEARCH_REPORT_PHASE4D_3_V2.md": "a7da85ebc3a6c023ff9a6f446257d61751eff0447a058477456e0eb9e870b9d0",
+    "external_transfer_evaluation_v2_run.log": "68fffa396dc7cfb5d36c3a5d10508db8b8c4ecb814a84d36e9ff92b375c4200b"
+  }
+}

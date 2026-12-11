@@ -1,0 +1,45 @@
+{
+  "phase": "4B.1",
+  "decision": "B",
+  "mat_lifetime_field_accessed": false,
+  "portal_capacity_graphs_visible_during_id_audit": true,
+  "external_outcome_values_extracted_or_used": false,
+  "official_input": {
+    "path": "external_data\\2019-01-24_batchdata_updated_struct_errorcorrect.mat",
+    "sha256": "9604dfd58926a99d8aece76e1c407defb7359190edcc21e4d4dd217a726882af",
+    "bytes": 2601295745
+  },
+  "model_artifacts": [
+    {
+      "path": "phase3\\frozen_external_model_coefficients.csv",
+      "sha256": "453963a32bfcbc24d8e1dd44a1d941a92a74ebbafbb7e14d1587d70003313a4f"
+    },
+    {
+      "path": "phase3\\frozen_training_manifest.csv",
+      "sha256": "bc269aaec6e8e21a688f8d3b6ebdc5b5d5e0407769a940254e87f63ba22e9487"
+    },
+    {
+      "path": "phase4a\\exploratory_seven_feature_coefficients.csv",
+      "sha256": "92e8c5425ea040ca55c64f46fe2d2c034d435f763ddc23db4778225e5fcac62e"
+    },
+    {
+      "path": "phase4a\\exploratory_seven_feature_preprocessing.csv",
+      "sha256": "b73c9d32636b642b227274ffda6e105d71fa7006350a912c34808d56e516c6a8"
+    }
+  ],
+  "frozen_predictors": {
+    "log_variance": "log10 population variance of Qdis,100(V)-Qdis,10(V), 1000-point 2.8\u20133.5 V grid, Ah",
+    "energy_efficiency_mean": "arithmetic mean of 91 per-cycle Edis/Echg ratios, cycles 10\u2013100, Wh/Wh",
+    "energy_efficiency_median": "median of the same 91 ratios"
+  },
+  "eligible_mat_cell_ids": [],
+  "eligible_reason": "No direct validation permitted under class B gate",
+  "analysis_code": {
+    "path": "build_phase4b_1.py",
+    "sha256": "674cdcd0ad130e9f62cc81bd289a0fcadf16feff007dccf7167871f6f7436aec"
+  },
+  "random_seed": null,
+  "random_seed_reason": "No bootstrap or stochastic analysis in Phase 4B.1",
+  "exclusion_rules": "No cells excluded for prediction; direct scoring is stopped for whole cohort by protocol incompatibility",
+  "primary_evaluation_metric_if_future_A_cohort": "paired cycle-scale RMSE difference, two-predictor minus baseline, with battery bootstrap 95% interval"
+}

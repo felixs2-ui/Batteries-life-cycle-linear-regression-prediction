@@ -1,0 +1,25 @@
+{
+  "phase": "4C.1B",
+  "decision": "Phase 4C.2 blocked",
+  "original_raw_file": {
+    "path": "original_data/2017-05-12_batchdata_updated_struct_errorcorrect.mat",
+    "size_bytes": 3025320241,
+    "sha256": "9d928ab978f0e3c70b31cb833a749fedd35094d01af76475d69b40aa3497f5ba",
+    "source": "https://huggingface.co/datasets/bsebench-org/severson-2019-raw/resolve/main/2017-05-12_batchdata_updated_struct_errorcorrect.mat"
+  },
+  "frozen_coefficients_sha256": "453963a32bfcbc24d8e1dd44a1d941a92a74ebbafbb7e14d1587d70003313a4f",
+  "frozen_training_manifest_sha256": "bc269aaec6e8e21a688f8d3b6ebdc5b5d5e0407769a940254e87f63ba22e9487",
+  "prior_protocol_sha256": "c77175e60e3a592e30994ba31cace535963b1a854a75ccb39a4c0d384112660f",
+  "code_sha256": {
+    "analyze_original.py": "414fe1cbb4a04182166e416d149606e550c523aa960ecfd49aec953e633d6016",
+    "integration_sensitivity.py": "cf1fd10bf6fa632e40e9ca7c7c0505c458a7a929c019fa235cd424a7c1a0d3a8",
+    "export_original_identity.m": "86f17fb3d793720db4ecabc053fee25ed79d75b5b34a1fb59dbb54c216d40d1a",
+    "make_notebooks.py": "021bd355e4dfa58e50269dd2a228001fb38fd70549dd2fa4674645a4a4b6e441"
+  },
+  "training_channels_matched": 40,
+  "original_energy_cycles_compared": 3640,
+  "external_common_cohort_admitted": 0,
+  "external_outcome_access": "none in Phase 4C.1B",
+  "prior_incidental_exposure": "portal plots and two terminal 0.0 Ah entries documented in Phase 4C",
+  "limitation": "original FastCharge JSON and MAT measured Wh absent; exact physical cycle and Wh equivalence unresolved"
+}

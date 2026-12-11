@@ -1,0 +1,6 @@
+feature,definition,unit
+log_variance,log10 population variance of Qd100(V)-Qd10(V) on 1000-point 2.8–3.5 V grid,log10(Ah²)
+mean_energy_efficiency,mean over all retained MAT labels 10–100 of Edis/Echg,dimensionless
+median_energy_efficiency,median of 91 per-cycle Edis/Echg ratios,dimensionless
+mean_coulombic_efficiency,mean of integrated Qdis/Qchg,dimensionless
+mean_voltage_efficiency,mean of (Edis/Qdis)/(Echg/Qchg),dimensionless

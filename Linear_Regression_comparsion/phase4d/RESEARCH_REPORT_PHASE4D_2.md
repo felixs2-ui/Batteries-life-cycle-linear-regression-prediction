@@ -1,0 +1,29 @@
+# Project 1 — Phase 4D.0–4D.2 report
+
+## Question and design
+
+The [Phase 4D protocol](HARMONIZED_TRANSFER_PROTOCOL.md) asks whether early energy efficiency adds predictive value beyond discharge-capacity log variance when both are measured with one MAT-native procedure, a new model is developed on Severson Batch 1, and its coefficients are later evaluated on independent Attia Batch 9 cells. This is **not** validation of the older Phase 3 coefficients. The older frozen-model transfer remains blocked because its JSON-derived and MAT-derived feature definitions were not shown equivalent in Phase 4C.1B.
+
+The new protocol was locked before opening Batch 1 lifetime trajectories. It explicitly discloses earlier inspection of Attia predictor distributions and incidental exposure to portal capacity plots and two terminal 0.0 Ah entries. It is therefore not fully untouched or prospectively blinded. The Attia lifetime outcomes remained sealed throughout Phase 4D.
+
+## Provenance, identity and cycles
+
+The 2017-05-12 Batch 1 MAT is a 3.03 GB [public mirror](https://huggingface.co/datasets/bsebench-org/severson-2019-raw) of the named [MATR source project](https://data.matr.io/1/projects/5c48dd2bc625d700019f3204); its SHA-256 is `9d928ab978f0e3c70b31cb833a749fedd35094d01af76475d69b40aa3497f5ba`. The official Attia 2019-01-24 MAT SHA-256 remains `9604dfd58926a99d8aece76e1c407defb7359190edcc21e4d4dd217a726882af`. The file manifests and provenance audit record the paths and hashes. Independent corroboration of the mirrored Batch 1 file against an official checksum was not available. This source cohort is the **46 MAT Batch 1 records**, not the old JSON-derived 40-cell training set. The two MAT barcode sets contain 46 and 45 unique values with **no physical barcode overlap**.
+
+The [authors' preprocessing](https://github.com/chueh-ermon/BMS-autoanalysis/blob/master/cell_analysis.m) stores current as C rate, time in minutes and retained cycles as consecutive labels after dropping the first raw cycle and unfinished final cycle. Both batches use this code, so MAT labels 10–100 have a shared operational meaning. They are not asserted to equal the old JSON processed labels. The new features use raw negative-current main-discharge traces, 2.8–3.5 V at 1,000 points without extrapolation, population variance and base-10 log. Charge/discharge Wh use sign-separated trapezoidal integration of V×I after conversion to amperes and hours, without bridging rests, sign transitions, nonpositive time steps or gaps over one minute. Each mean efficiency requires all 91 cycles. These are **operational MAT-derived** measurements; no claim is made of absolute instrument Wh accuracy or equivalence to the missing JSON pipeline.
+
+## Eligibility and measurement quality
+
+The exact same code reconstructed features for 46 source and 45 external rows. **45 source** and **45 external** rows pass the locked early measurement screen. Source row 18, barcode `EL150800453240`, has 31 cycles with more than 5% integrated-versus-MAT-summary capacity discrepancy (maximum charge discrepancy 44.3%), plus 44 long gaps. It is held out as an unresolved early measurement record. No cell was removed because its predictor looked unusual. The Attia external results reproduce earlier candidate values: maximum absolute log-variance difference `8.9×10⁻¹⁶` and zero mean-efficiency difference. This cross-run check confirms code consistency, not instrument-level validation. The [quality audit](harmonized_measurement_quality_audit.csv) lists all cell-level checks.
+
+## Source endpoint gate and model status
+
+After locking the feature file hashes and eligible barcode list, a separate source-only script opened Batch 1 capacity summaries. The first retained label has **zero discharge** in all 46 source rows, confirmed in early traces before endpoint extraction, so the prespecified endpoint rule treats it as invalid rather than a failure. Every row has a later valid baseline above 0.88 Ah, but **none** records a subsequent valid capacity below 0.88 Ah. The final capacities span approximately **0.88006 to 1.04328 Ah**. For all 46 records the author-provided `cycle_life` is exactly the recorded summary length plus one, consistent with an unobserved threshold crossing. Such records are right-censored for this endpoint; a cycle count beyond the record is not an observed failure time.
+
+As a result, **zero source cells have an observed endpoint**, including the 45 feature-eligible cells. The minimum source-outcome gate for OLS fails. Models A and B were **not fitted**; no training R², cross-validated RMSE/MAE, policy-group sensitivity, out-of-fold predictions or frozen coefficients can honestly be reported. The model-development script stops at this gate and leaves no empty frozen-model artifacts. The [readiness ledger](HARMONIZED_TRANSFER_READINESS.md) records the exact blocker.
+
+## Next evidence required
+
+The [authors' `LoadData.m`](https://github.com/rdbraatz/data-driven-prediction-of-battery-cycle-life-before-capacity-degradation/blob/master/LoadData.m) shows that some Batch 1 cells continued in Batch 2. Adding those records, another source batch, or a censored-outcome model would change the prespecified source population or model class. A **versioned protocol amendment** must first justify that change and audit identities, continuity and endpoint definitions. It must not silently treat `cycle_life = recorded length + 1` as failure. The external Attia cohort remains untouched and Phase 4D.3 stays blocked. The old Phase 4B.2/4C.2 gates remain in force independently.
+
+Executed notebook 18 documents the harmonized data and feature audit; notebook 19 documents the blocked source model gate. The scripts, CSVs, protocol lock and analysis manifest make the completed work reproducible.

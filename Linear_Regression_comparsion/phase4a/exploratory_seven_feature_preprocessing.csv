@@ -1,0 +1,8 @@
+feature,imputer_median,scaler_mean,scaler_scale,units
+log_variance,-3.3461452685,-3.4101427559499995,0.38607341530632777,Ah
+energy_efficiency_mean,0.872211033076854,0.8725392035226001,0.005132557563928247,both energies Wh
+voltage_efficiency_mean,0.8715521514227551,0.8723064686200324,0.0051068933664806014,"Arithmetic mean of (Edis/Qdis)/(Echg/Qchg), cycles 10–100"
+discharge_capacity_10,1.07830305,1.0777112075,0.007760754851636142,"Cycle 10 discharge capacity, Ah"
+dc_internal_resistance_100,0.01693443767726415,0.0169424526393413,0.0006679004296167147,same measurement protocol required
+temperature_average_mean,32.76421998621343,32.53626737437405,1.0118753573911028,"Mean of per-cycle average temperature, cycles 10–100, degrees C"
+charge_duration_mean,603.4285714285714,640.0351648351649,79.57483641218094,"Mean of per-cycle charging duration, cycles 10–100, seconds"

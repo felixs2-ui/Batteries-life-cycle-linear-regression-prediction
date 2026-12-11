@@ -1,0 +1,61 @@
+model,fold,best_parameters
+baseline_ols,0,{}
+baseline_ols,1,{}
+baseline_ols,2,{}
+baseline_ols,3,{}
+baseline_ols,4,{}
+energy_mean_ols,0,{}
+energy_mean_ols,1,{}
+energy_mean_ols,2,{}
+energy_mean_ols,3,{}
+energy_mean_ols,4,{}
+energy_median_ols,0,{}
+energy_median_ols,1,{}
+energy_median_ols,2,{}
+energy_median_ols,3,{}
+energy_median_ols,4,{}
+energy_trimmed_ols,0,{}
+energy_trimmed_ols,1,{}
+energy_trimmed_ols,2,{}
+energy_trimmed_ols,3,{}
+energy_trimmed_ols,4,{}
+energy_mean_huber,0,"{'huberregressor__alpha': 0.01, 'huberregressor__epsilon': 2.0}"
+energy_mean_huber,1,"{'huberregressor__alpha': 0.01, 'huberregressor__epsilon': 2.0}"
+energy_mean_huber,2,"{'huberregressor__alpha': 0.01, 'huberregressor__epsilon': 2.0}"
+energy_mean_huber,3,"{'huberregressor__alpha': 0.01, 'huberregressor__epsilon': 2.0}"
+energy_mean_huber,4,"{'huberregressor__alpha': 0.01, 'huberregressor__epsilon': 2.0}"
+energy_mean_ridge,0,{'ridge__alpha': np.float64(3.1622776601683795)}
+energy_mean_ridge,1,{'ridge__alpha': np.float64(3.1622776601683795)}
+energy_mean_ridge,2,{'ridge__alpha': np.float64(3.1622776601683795)}
+energy_mean_ridge,3,{'ridge__alpha': np.float64(1.0)}
+energy_mean_ridge,4,{'ridge__alpha': np.float64(3.1622776601683795)}
+full_ridge,0,{'ridge__alpha': np.float64(31.622776601683793)}
+full_ridge,1,{'ridge__alpha': np.float64(31.622776601683793)}
+full_ridge,2,{'ridge__alpha': np.float64(100.0)}
+full_ridge,3,{'ridge__alpha': np.float64(31.622776601683793)}
+full_ridge,4,{'ridge__alpha': np.float64(31.622776601683793)}
+reduced_ridge,0,{'ridge__alpha': np.float64(31.622776601683793)}
+reduced_ridge,1,{'ridge__alpha': np.float64(100.0)}
+reduced_ridge,2,{'ridge__alpha': np.float64(100.0)}
+reduced_ridge,3,{'ridge__alpha': np.float64(10.0)}
+reduced_ridge,4,{'ridge__alpha': np.float64(31.622776601683793)}
+full_lasso,0,{'lasso__alpha': np.float64(0.019306977288832496)}
+full_lasso,1,{'lasso__alpha': np.float64(0.005179474679231213)}
+full_lasso,2,{'lasso__alpha': np.float64(0.019306977288832496)}
+full_lasso,3,{'lasso__alpha': np.float64(0.019306977288832496)}
+full_lasso,4,{'lasso__alpha': np.float64(0.019306977288832496)}
+reduced_lasso,0,{'lasso__alpha': np.float64(0.019306977288832496)}
+reduced_lasso,1,{'lasso__alpha': np.float64(0.0013894954943731374)}
+reduced_lasso,2,{'lasso__alpha': np.float64(0.019306977288832496)}
+reduced_lasso,3,{'lasso__alpha': np.float64(0.019306977288832496)}
+reduced_lasso,4,{'lasso__alpha': np.float64(0.0026826957952797246)}
+full_elastic_net,0,"{'elasticnet__alpha': np.float64(0.12915496650148828), 'elasticnet__l1_ratio': 0.2}"
+full_elastic_net,1,"{'elasticnet__alpha': np.float64(0.046415888336127774), 'elasticnet__l1_ratio': 0.2}"
+full_elastic_net,2,"{'elasticnet__alpha': np.float64(0.016681005372000592), 'elasticnet__l1_ratio': 0.5}"
+full_elastic_net,3,"{'elasticnet__alpha': np.float64(0.016681005372000592), 'elasticnet__l1_ratio': 0.8}"
+full_elastic_net,4,"{'elasticnet__alpha': np.float64(0.046415888336127774), 'elasticnet__l1_ratio': 0.5}"
+reduced_elastic_net,0,"{'elasticnet__alpha': np.float64(0.046415888336127774), 'elasticnet__l1_ratio': 0.5}"
+reduced_elastic_net,1,"{'elasticnet__alpha': np.float64(0.002154434690031882), 'elasticnet__l1_ratio': 0.8}"
+reduced_elastic_net,2,"{'elasticnet__alpha': np.float64(0.016681005372000592), 'elasticnet__l1_ratio': 0.5}"
+reduced_elastic_net,3,"{'elasticnet__alpha': np.float64(0.016681005372000592), 'elasticnet__l1_ratio': 0.5}"
+reduced_elastic_net,4,"{'elasticnet__alpha': np.float64(0.005994842503189409), 'elasticnet__l1_ratio': 0.5}"

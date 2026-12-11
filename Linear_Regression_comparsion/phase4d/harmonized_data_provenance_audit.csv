@@ -1,0 +1,3 @@
+cohort,raw_path,mat_rows,barcode_overlap_between_cohorts,source_provenance,units_source
+source,D:\zFelix\UIUC\MSE\self_project\project1\Linear_Regression_comparsion\phase4c1b\original_data\2017-05-12_batchdata_updated_struct_errorcorrect.mat,46,0,Hugging Face public mirror of MATR,"authors cell_analysis.m: I C rate, t minutes, V volts"
+external,D:\zFelix\UIUC\MSE\self_project\project1\Linear_Regression_comparsion\phase4b\external_data\2019-01-24_batchdata_updated_struct_errorcorrect.mat,45,0,official MATR download,"authors cell_analysis.m: I C rate, t minutes, V volts"

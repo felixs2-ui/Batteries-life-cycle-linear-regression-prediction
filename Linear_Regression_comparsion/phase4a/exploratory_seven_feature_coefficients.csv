@@ -1,0 +1,9 @@
+term,standardized_coefficient,raw_coefficient
+intercept,2.7903311637692614,
+log_variance,-0.12372905199097714,-0.32048063162495927
+energy_efficiency_mean,0.0,0.0
+voltage_efficiency_mean,0.0,0.0
+discharge_capacity_10,0.025538700801929583,3.2907495843069245
+dc_internal_resistance_100,-0.03425849739051691,-51.29282131196815
+temperature_average_mean,-0.0,-0.0
+charge_duration_mean,0.008697392114228977,0.00010929827199616613

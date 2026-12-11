@@ -1,0 +1,53 @@
+Python 3.14.7 | NumPy 2.5.5 | pandas 3.1.2 | matplotlib 3.11.2
+Matched 43 manifest-pinned SHA-256 hashes before and after analysis; also verified stability of the Phase 4D.3 manifest and legacy comparison input.
+Matched frozen features and Phase 4D.3 overall and policy errors; model fitting count = 0.
+Eligible cells by batch = 45 / 43 / 46 / 45; exactly 91 cycles per cell.
+Maximum cycle identity error = 3.33e-16
+
+COULOMBIC INTEGRATION AUDIT
+       row_type  batch  n_cycles  n_eta_q_gt_one  eta_q_gt_one_fraction  max_eta_q
+          batch    1.0    4095.0          4083.0               0.997070   1.009030
+          batch    2.0    3913.0          3893.0               0.994889   1.009834
+          batch    3.0    4186.0          4136.0               0.988055   1.012189
+          batch    9.0    4095.0          4074.0               0.994872   1.017811
+phase3_old_json    NaN   11011.0          9314.0               0.845881   1.008718
+
+MARGINAL SHIFTS
+                  feature  source_mean  external_mean  shift_in_source_sd
+             log_variance    -3.230585      -3.940737           -2.753898
+   mean_energy_efficiency     0.870515       0.877381            1.473183
+  mean_voltage_efficiency     0.868962       0.872249            0.717453
+mean_coulombic_efficiency     1.001787       1.005896           11.371363
+    mean_charge_voltage_v     3.481596       3.472587           -1.009963
+ mean_discharge_voltage_v     3.025325       3.028922            0.415571
+       mean_voltage_gap_v     0.456271       0.443664           -0.733091
+           observed_log10     2.667069       2.874399            2.199043
+
+FROZEN EXTERNAL ERRORS | POST-HOC DESCRIPTIVE DIAGNOSTIC
+     feature  external_n  cycle_rmse_A  cycle_rmse_B  cycle_bias_A  cycle_bias_B  log_delta_B_minus_A
+         all          45     94.282682     98.373058     -8.162790    -24.411799            -0.009824
+       below          31    104.812807    113.135226    -28.764641    -48.343023            -0.010923
+within range          14     65.168805     52.569461     37.455596     28.578769            -0.007390
+
+POLICIES | POST-HOC DESCRIPTIVE DIAGNOSTIC
+           policy  life_mean  cycle_rmse_A  cycle_rmse_B  cycle_rmse_B_minus_A  cycle_sse_B_minus_A
+  3.6-6-5.6-4.755      755.0     87.405277     63.619211            -23.786066        -17961.391928
+4.4-5.6-5.2-4.252      840.8     99.834406     98.354006             -1.480400         -1466.990493
+ 4.8-5.2-5.2-4.16      890.0    115.182069    146.432705             31.250636         40878.140935
+ 5.2-5.2-4.8-4.16      889.6    107.061207    102.465075             -4.596132         -4815.052511
+  6-5.6-4.4-3.834      880.4    110.933527    153.525812             42.592285         56319.637868
+  7-4.8-4.8-3.652      869.8    114.421413     97.445201            -16.976212        -17983.463070
+   8-4.4-4.4-3.94      701.6     49.491956     40.547769             -8.944187         -4026.660668
+        8-6-4.8-3      584.0     71.588970     59.243293            -12.345677         -8076.064510
+     8-7-5.2-2.68      496.0     68.516226     56.684678            -11.831548         -7406.602410
+
+RESIDUAL CORRELATIONS | POST-HOC DESCRIPTIVE DIAGNOSTIC
+scope                      between_policy_means  pooled_cells  within_policy_centered
+feature                                                                              
+mean_charge_voltage_v                 -0.804868     -0.519807               -0.289883
+mean_coulombic_efficiency             -0.486983     -0.496297               -0.514123
+mean_discharge_voltage_v               0.374229      0.463539                0.509494
+mean_energy_efficiency                 0.622453      0.431525                0.302602
+mean_voltage_efficiency                0.602624      0.519265                0.472149
+
+Wrote four Phase 4D.4 CSV tables and three figures.
